@@ -1,7 +1,85 @@
 {
-  "updated": "2026-11-30T07:02:18.565489Z",
-  "count": 190,
+  "updated": "2026-11-30T20:56:38.906573Z",
+  "count": 185,
   "jobs": [
+    {
+      "id": "sr-744000164384209",
+      "title": "Technicien.ne Comptable - Mikros Animation",
+      "company": "Rodeo FX",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000164384209",
+      "created": "2026-11-30T19:23:19.967Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000164376568",
+      "title": "Technicien.ne Comptable - Mikros Animation",
+      "company": "Rodeo FX",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000164376568",
+      "created": "2026-11-30T18:32:02.046Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000164363359",
+      "title": "Lighting Lead",
+      "company": "Rodeo FX",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000164363359",
+      "created": "2026-11-30T17:14:12.536Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000164358809",
+      "title": "Partnerships & Business Development Manager",
+      "company": "Gameloft Montreal",
+      "location": "Seattle, us",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000164358809",
+      "created": "2026-11-30T16:54:50.802Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
+    {
+      "id": "sr-744000164350449",
+      "title": "Lead UI Artist - New IP",
+      "company": "Gameloft Montreal",
+      "location": "Barcelona, es",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000164350449",
+      "created": "2026-11-30T16:21:02.530Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
+    {
+      "id": "sr-744000164349177",
+      "title": "Lead Product Manager (Asphalt Legends)",
+      "company": "Gameloft Montreal",
+      "location": "Barcelona, es",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000164349177",
+      "created": "2026-11-30T16:20:24.018Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
     {
       "id": "sr-744000163831209",
       "title": "Lead VFX Artist",
@@ -68,19 +146,6 @@
       "source": "Rodeo FX"
     },
     {
-      "id": "sr-744000163755999",
-      "title": "Technicien.ne Comptable - Mikros Animation",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000163755999",
-      "created": "2026-11-25T19:43:57.180Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
       "id": "sr-744000163701689",
       "title": "Senior Gameplay/Network Programmer",
       "company": "Gameloft Montreal",
@@ -116,45 +181,6 @@
       "salary_max": null,
       "url": "https://careers.smartrecruiters.com/Gameloft/744000163468009",
       "created": "2026-11-24T14:11:21.123Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
-      "id": "sr-744000163466139",
-      "title": "Lead Product Manager (Asphalt 9)",
-      "company": "Gameloft Montreal",
-      "location": "Barcelona, es",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000163466139",
-      "created": "2026-11-24T14:04:24.084Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
-      "id": "sr-744000163432159",
-      "title": "Lead UI Artist",
-      "company": "Gameloft Montreal",
-      "location": "Barcelona, es",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000163432159",
-      "created": "2026-11-24T10:48:58.010Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
-      "id": "sr-744000163422269",
-      "title": "Partnerships & Business Development Manager",
-      "company": "Gameloft Montreal",
-      "location": "Seattle, us",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000163422269",
-      "created": "2026-11-24T10:03:39.560Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
     },
@@ -614,19 +640,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "lv-659d3dcb-1233-41b6-ae3d-82d1ad713551",
-      "title": "Sous-chef - ECHO | Sous Chef - ECHO",
-      "company": "Cirque du Soleil",
-      "location": "*En tournée | On tour",
-      "description": "Sous-chef – Spectacles en tournée\n \nServices alimentaires\n \n \n \n* Il s’agit d’un poste à temps plein impliquant des tournées internationales. La personne retenue travaillera et voyagera dans plusieurs pays au sein d’une compagnie de tournée internationale où l’anglais est la langue de travail de la production — une maîtrise parfaite de l’anglais est donc requise pour exercer les fonctions liées à ce poste.*\n \n \nNous recherchons un sous-chef compétent et polyvalent pour soutenir les opérations cu",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/659d3dcb-1233-41b6-ae3d-82d1ad713551",
-      "created": "2026-11-13T15:49:17.139000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
       "id": "sr-744000161423999",
       "title": "FX Artist - Senior",
       "company": "Rodeo FX",
@@ -861,19 +874,6 @@
       "source": "Gameloft Montreal"
     },
     {
-      "id": "sr-744000159606824",
-      "title": "Senior Game Developer (C++)",
-      "company": "Gameloft Montreal",
-      "location": "Lviv, ua",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000159606824",
-      "created": "2026-11-04T11:25:47.675Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "sr-744000159607225",
       "title": "C++ Game Developer ",
       "company": "Gameloft Montreal",
@@ -1043,19 +1043,6 @@
       "source": "Keywords Studios"
     },
     {
-      "id": "lv-4df23819-c3c1-4d12-a7ae-6f65026cab9f",
-      "title": "Assistant.e chef.fe Éclairage - ALEGRIA | Assistant Head of Lighting - ALEGRIA",
-      "company": "Cirque du Soleil",
-      "location": "*En tournée | On tour",
-      "description": "Adjoint au chef de département, Éclairage – Spectacle en tournée\nÉclairage de scène\n \n \n \n* Il s’agit d’un poste à temps plein impliquant des tournées internationales. La personne retenue travaillera et voyagera dans plusieurs pays au sein d’une compagnie de tournée internationale où l’anglais est la langue de travail de la production — une maîtrise parfaite de l’anglais est donc requise pour exercer les fonctions liées à ce poste.*\n \n \nNous recherchons un chef de département adjoint (« AHOD ») ",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/4df23819-c3c1-4d12-a7ae-6f65026cab9f",
-      "created": "2026-10-28T16:05:12.520000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
       "id": "sr-744000158285779",
       "title": "Lead UI Artist [Freelance]",
       "company": "Gameloft Montreal",
@@ -1210,19 +1197,6 @@
       "created": "2026-10-26T21:54:24.924000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
-    },
-    {
-      "id": "sr-744000157899079",
-      "title": "Crowd Simulation Supervisor",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000157899079",
-      "created": "2026-10-26T19:27:07.583Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
     },
     {
       "id": "sr-744000157898193",
@@ -1446,32 +1420,6 @@
       "source": "Rodeo FX"
     },
     {
-      "id": "sr-744000155739956",
-      "title": "Crowd Artist - Senior",
-      "company": "Rodeo FX",
-      "location": "Bengaluru, in",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000155739956",
-      "created": "2026-10-15T12:10:22.135Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000155619417",
-      "title": "Superviseur.e de simulation de foule",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000155619417",
-      "created": "2026-10-14T22:20:50.503Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
       "id": "lv-3462486c-f14b-49ba-ba92-90bb1a94c421",
       "title": "Chef d’équipe – Comptes payables | Team Lead – Accounts Payable",
       "company": "Cirque du Soleil",
@@ -1678,19 +1626,6 @@
       "created": "2026-09-22T19:19:30.601Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000151071149",
-      "title": "[Dungeons & Dragons PC-Console] Producteur(trice) - Producer",
-      "company": "Gameloft Montreal",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000151071149",
-      "created": "2026-09-22T15:22:41.928Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "sr-744000150979240",
