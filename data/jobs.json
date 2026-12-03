@@ -1,7 +1,150 @@
 {
-  "updated": "2026-12-02T13:40:07.899080Z",
-  "count": 186,
+  "updated": "2026-12-03T17:56:23.350384Z",
+  "count": 187,
   "jobs": [
+    {
+      "id": "sr-744000165088929",
+      "title": "VFX Production Assistant IO - Senior",
+      "company": "Rodeo FX",
+      "location": "Bengaluru, in",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165088929",
+      "created": "2026-12-03T16:40:42.083Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000165078909",
+      "title": "Motion Graphics Artist",
+      "company": "Rodeo FX",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165078909",
+      "created": "2026-12-03T15:53:17.200Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000165077946",
+      "title": "Game Producer (Narrative team)",
+      "company": "Gameloft Montreal",
+      "location": "Lviv, ua",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000165077946",
+      "created": "2026-12-03T15:50:02.145Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
+    {
+      "id": "sr-744000165073722",
+      "title": "Artiste Motion Graphics",
+      "company": "Rodeo FX",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165073722",
+      "created": "2026-12-03T15:40:04.017Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000165066224",
+      "title": "VFX Producer - Senior",
+      "company": "Rodeo FX",
+      "location": "Bengaluru, in",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165066224",
+      "created": "2026-12-03T15:05:45.582Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "lv-d9e8a238-cf38-452f-82ee-5b51b08f0362",
+      "title": "Technicien Éclairage - ALEGRIA | Lighting Technician - ALEGRIA",
+      "company": "Cirque du Soleil",
+      "location": "*En tournée | On tour",
+      "description": "Technicien en éclairage - Spectacle en tournée\nÉclairage de scène\n \n* Il s’agit d’un poste à temps plein impliquant des tournées internationales. La personne retenue travaillera et voyagera dans plusieurs pays au sein d’une compagnie de tournée internationale où l’anglais est la langue de travail de la production — une maîtrise parfaite de l’anglais est donc requise pour exercer les fonctions liées à ce poste*\n \nNous recherchons un technicien en éclairage pour rejoindre l’une des tournées du Cir",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/d9e8a238-cf38-452f-82ee-5b51b08f0362",
+      "created": "2026-12-03T14:43:30.614000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "sr-744000165045900",
+      "title": "Lead Product Manager - Asphalt Legends",
+      "company": "Gameloft Montreal",
+      "location": "Barcelona, es",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000165045900",
+      "created": "2026-12-03T13:48:39.117Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
+    {
+      "id": "gh-8438250",
+      "title": "ACD Copy ",
+      "company": "Sid Lee",
+      "location": "New York, New York, United States",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=8438250",
+      "created": "2026-12-03T11:37:11-05:00",
+      "category": "Agence",
+      "source": "Sid Lee"
+    },
+    {
+      "id": "sr-744000164828949",
+      "title": "Lighting Lead",
+      "company": "Rodeo FX",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000164828949",
+      "created": "2026-12-02T15:54:55.036Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000164826920",
+      "title": "Lighting Lead",
+      "company": "Rodeo FX",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000164826920",
+      "created": "2026-12-02T15:54:06.615Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000164828133",
+      "title": "Embedded QA",
+      "company": "Gameloft Montreal",
+      "location": "Paris, fr",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000164828133",
+      "created": "2026-12-02T15:53:21.820Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
     {
       "id": "sr-744000164789039",
       "title": "Coordinateur.trice VFX",
@@ -55,19 +198,6 @@
       "source": "Rodeo FX"
     },
     {
-      "id": "sr-744000164652259",
-      "title": "Artiste principal.e eclairagiste",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000164652259",
-      "created": "2026-12-01T21:03:12.187Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
       "id": "sr-744000164643317",
       "title": "Producteur.trice VFX - Manifestation d’intérêt",
       "company": "Rodeo FX",
@@ -107,19 +237,6 @@
       "source": "Rodeo FX"
     },
     {
-      "id": "sr-744000164642534",
-      "title": "Lighting Lead",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000164642534",
-      "created": "2026-12-01T20:04:08.586Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
       "id": "sr-744000164601223",
       "title": "Artiste de maquettes - Senior - Contrat temporaire",
       "company": "Rodeo FX",
@@ -144,19 +261,6 @@
       "created": "2026-12-01T16:22:27.147Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000164574279",
-      "title": "Game Producer (Narrative team)",
-      "company": "Gameloft Montreal",
-      "location": "Lviv, ua",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000164574279",
-      "created": "2026-12-01T14:49:05.292Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "sr-744000164404089",
@@ -220,19 +324,6 @@
       "salary_max": null,
       "url": "https://careers.smartrecruiters.com/Gameloft/744000164350449",
       "created": "2026-11-30T16:21:02.530Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
-      "id": "sr-744000164349177",
-      "title": "Lead Product Manager (Asphalt Legends)",
-      "company": "Gameloft Montreal",
-      "location": "Barcelona, es",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000164349177",
-      "created": "2026-11-30T16:20:24.018Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
     },
@@ -588,19 +679,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "sr-744000162096869",
-      "title": "3D Gameplay Animator",
-      "company": "Gameloft Montreal",
-      "location": "Lviv, ua",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000162096869",
-      "created": "2026-11-17T14:51:16.226Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "lv-5ecaec0b-a6a7-48f7-9534-00ff08401db4",
       "title": "Brand Identity Advisor",
       "company": "Cirque du Soleil",
@@ -796,19 +874,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "sr-744000160866640",
-      "title": "DFX Supervisor",
-      "company": "Rodeo FX",
-      "location": "Paris, fr",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000160866640",
-      "created": "2026-11-10T12:55:31.369Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
       "id": "lv-b3635a1e-6683-4511-842f-0a6260bcd738",
       "title": "Ticket Agent – 'Auana",
       "company": "Cirque du Soleil",
@@ -991,19 +1056,6 @@
       "source": "Gameloft Montreal"
     },
     {
-      "id": "sr-744000159607225",
-      "title": "C++ Game Developer ",
-      "company": "Gameloft Montreal",
-      "location": "Lviv, ua",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000159607225",
-      "created": "2026-11-04T11:24:14.251Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "sr-744000159607510",
       "title": "Narrative Designer (DISNEY DREAMLIGHT VALLEY)",
       "company": "Gameloft Montreal",
@@ -1104,19 +1156,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/3ccbf2e9-6a72-47a6-b7d5-dbdcaf7476cb",
       "created": "2026-10-30T20:01:05.901000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-d53d6304-1f4f-4f1e-9d5c-6ae9962f1e5c",
-      "title": "Technicien.ne gréage - KURIOS | Rigging Technician - KURIOS",
-      "company": "Cirque du Soleil",
-      "location": "*En tournée | On tour",
-      "description": "Technicien en gréage – Spectacle en tournée\nGréeur acrobatique\n \n*Il s’agit d’un poste à temps plein impliquant des tournées internationales. La personne retenue travaillera et voyagera dans plusieurs pays au sein d’une compagnie de tournée internationale où l’anglais est la langue de travail de la production — une maîtrise parfaite de l’anglais est donc requise pour exercer les fonctions liées à ce poste.*\n \nNous recherchons un technicien en gréage pour rejoindre l’un des spectacles en tournée ",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/d53d6304-1f4f-4f1e-9d5c-6ae9962f1e5c",
-      "created": "2026-10-30T17:16:58.192000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
@@ -1667,19 +1706,6 @@
       "source": "Gameloft Montreal"
     },
     {
-      "id": "sr-744000152266890",
-      "title": "Regional Head Of Technology (Rodeo FX India)",
-      "company": "Rodeo FX",
-      "location": "Bengaluru, in",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000152266890",
-      "created": "2026-09-28T20:23:36.108Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
       "id": "sr-744000150979240",
       "title": "Senior Concept Artist",
       "company": "Gameloft Montreal",
@@ -1923,19 +1949,6 @@
       "salary_max": null,
       "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=7669126",
       "created": "2026-08-28T14:13:18-04:00",
-      "category": "Agence",
-      "source": "Sid Lee"
-    },
-    {
-      "id": "gh-8139618",
-      "title": "ACD, Content",
-      "company": "Sid Lee",
-      "location": "Toronto, Ontario, Canada",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=8139618",
-      "created": "2026-08-28T14:10:49-04:00",
       "category": "Agence",
       "source": "Sid Lee"
     },
