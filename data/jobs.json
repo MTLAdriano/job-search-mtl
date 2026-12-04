@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-03T17:56:23.350384Z",
-  "count": 187,
+  "updated": "2026-12-04T10:08:57.854173Z",
+  "count": 183,
   "jobs": [
+    {
+      "id": "sr-744000165198194",
+      "title": "Digital Project Manager (SEA & Pakistan)",
+      "company": "Gameloft Montreal",
+      "location": "Jakarta, id",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000165198194",
+      "created": "2026-12-04T09:56:22.367Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
+    {
+      "id": "sr-744000165180820",
+      "title": "Lead Gameplay Designer",
+      "company": "Gameloft Montreal",
+      "location": "Barcelona, es",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000165180820",
+      "created": "2026-12-04T08:07:47.188Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
     {
       "id": "sr-744000165088929",
       "title": "VFX Production Assistant IO - Senior",
@@ -406,19 +432,6 @@
       "source": "Gameloft Montreal"
     },
     {
-      "id": "sr-744000163468009",
-      "title": "Lead Gameplay Designer",
-      "company": "Gameloft Montreal",
-      "location": "Barcelona, es",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000163468009",
-      "created": "2026-11-24T14:11:21.123Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "lv-46984425-9c0a-4cf9-9079-f95c18ca2202",
       "title": "Assistant.e chef.fe de gréeur – ECHO | Assistant Head of Rigging – ECHO",
       "company": "Cirque du Soleil",
@@ -428,19 +441,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/46984425-9c0a-4cf9-9079-f95c18ca2202",
       "created": "2026-11-23T21:03:23.244000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-528e222d-6d20-471f-be3d-465026d4a055",
-      "title": "Head of Department, Wardrobe - ALIZÉ",
-      "company": "Cirque du Soleil",
-      "location": "Berlin",
-      "description": "Head of Department, Wardrobe - ALIZÉ\nCostumes and Props\n \n  \nWe are looking for a Head of Department (“HOD”), Wardrobe to lead our Wardrobe team. In collaboration with the Show Technical Director and Costume Shop, this position will lead the wardrobe team to construct, maintain, and run the production costumes in a safe and consistent manner.\n \nThe Wardrobe HOD will have the opportunity to: \nOversee all departmental task lists and crew scheduling of day and show crews, rehearsals, trainings and ",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/528e222d-6d20-471f-be3d-465026d4a055",
-      "created": "2026-11-23T18:04:07.107000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
@@ -1186,19 +1186,6 @@
       "source": "Gameloft Montreal"
     },
     {
-      "id": "sr-744000158232289",
-      "title": "3D Animator (Middle/Senior)",
-      "company": "Gameloft Montreal",
-      "location": "Ho Chi Minh City, vn",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000158232289",
-      "created": "2026-10-28T08:46:53.519Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "sr-744000158230061",
       "title": "2D Artist (Middle/Senior)",
       "company": "Gameloft Montreal",
@@ -1247,19 +1234,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/4ff93ea9-d4e4-4b2f-bd2d-66663f120fd8",
       "created": "2026-10-27T13:40:29.334000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-a5937d1e-5530-43a7-a447-c0ea31be0296",
-      "title": "Plombier - ALEGRIA  | Plumber - ALEGRIA",
-      "company": "Cirque du Soleil",
-      "location": "*En tournée | On tour",
-      "description": "Plombier – Spectacle de Tournée\nSite et infrastructures\n \n \n* Il s’agit d’un poste à temps plein impliquant des tournées internationales. La personne retenue travaillera et voyagera dans plusieurs pays au sein d’une compagnie de tournée internationale où l’anglais est la langue de travail de la production — une maîtrise parfaite de l’anglais est donc requise pour exercer les fonctions liées à ce poste.*\n \n \nNous recherchons un plombier qualifié et expérimenté pour rejoindre l’équipe des opératio",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/a5937d1e-5530-43a7-a447-c0ea31be0296",
-      "created": "2026-10-27T13:36:33.916000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
@@ -1459,19 +1433,6 @@
       "source": "Gameloft Montreal"
     },
     {
-      "id": "sr-744000156498423",
-      "title": "Principal 3D Environment Artist",
-      "company": "Gameloft Montreal",
-      "location": "Yogyakarta, id",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000156498423",
-      "created": "2026-10-20T08:46:07.859Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "lv-e2bf9371-7de8-4f8b-b821-aea7c5090f23",
       "title": "Director of Commercial Finance - Americas",
       "company": "Cirque du Soleil",
@@ -1626,19 +1587,6 @@
       "created": "2026-10-06T00:03:27.649000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
-    },
-    {
-      "id": "sr-744000153435271",
-      "title": "3D Environment Supervisor",
-      "company": "Gameloft Montreal",
-      "location": "Yogyakarta, id",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000153435271",
-      "created": "2026-10-05T08:42:09.622Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "lv-993f40d6-9cd6-4c8d-928b-74d25299d6d8",
