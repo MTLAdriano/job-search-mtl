@@ -1,7 +1,85 @@
 {
-  "updated": "2026-12-04T10:08:57.854173Z",
-  "count": 183,
+  "updated": "2026-12-04T20:29:39.349649Z",
+  "count": 188,
   "jobs": [
+    {
+      "id": "lv-7391d6f7-4eae-415e-b18f-bd25ad8cfd2e",
+      "title": "Directeur·rice de production | Director of Production",
+      "company": "Cirque du Soleil",
+      "location": "Montréal, QC",
+      "description": "Directeur·rice de production\nCréation et production\nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission Depuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos productions à ",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/7391d6f7-4eae-415e-b18f-bd25ad8cfd2e",
+      "created": "2026-12-04T16:24:20.878000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-1702e2af-a284-4e3c-bca8-99dd3974adc2",
+      "title": "Producteur·trice délégué·e | Executive Producer",
+      "company": "Cirque du Soleil",
+      "location": "Montréal, QC",
+      "description": "Producteur·rice délégué·e\nCréation et production\nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission Depuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos productions à ven",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/1702e2af-a284-4e3c-bca8-99dd3974adc2",
+      "created": "2026-12-04T15:29:07.802000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-df01043a-01c8-45ca-8026-dfb0f13cad2b",
+      "title": "Directeur·rice technique | Technical Director",
+      "company": "Cirque du Soleil",
+      "location": "Montréal, QC",
+      "description": " Directeur Technique\nCréation et production\nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission Depuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos productions à venir à ",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/df01043a-01c8-45ca-8026-dfb0f13cad2b",
+      "created": "2026-12-04T14:47:02.787000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "gh-6560640",
+      "title": "Designer UX - UX Designer",
+      "company": "Sid Lee",
+      "location": "Montréal, Quebec, Canada",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=6560640",
+      "created": "2026-12-04T14:02:59-05:00",
+      "category": "Agence",
+      "source": "Sid Lee"
+    },
+    {
+      "id": "gh-7395541",
+      "title": "Analyste financier.ère Senior - Senior Financial Analyst",
+      "company": "Sid Lee",
+      "location": "Montréal, Quebec, Canada",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=7395541",
+      "created": "2026-12-04T14:00:35-05:00",
+      "category": "Agence",
+      "source": "Sid Lee"
+    },
+    {
+      "id": "gh-8094131",
+      "title": "Gestionnaire de projet numérique - Digital Project Manager",
+      "company": "Sid Lee",
+      "location": "Montréal, Quebec, Canada",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=8094131",
+      "created": "2026-12-04T13:54:29-05:00",
+      "category": "Agence",
+      "source": "Sid Lee"
+    },
     {
       "id": "sr-744000165198194",
       "title": "Digital Project Manager (SEA & Pakistan)",
@@ -521,19 +599,6 @@
       "created": "2026-11-20T19:27:08.843Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
-    },
-    {
-      "id": "gh-7395541",
-      "title": "Analyste financier.ère Senior - Senior Financial Analyst",
-      "company": "Sid Lee",
-      "location": "Montréal, Quebec, Canada",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=7395541",
-      "created": "2026-11-20T16:24:46-05:00",
-      "category": "Agence",
-      "source": "Sid Lee"
     },
     {
       "id": "sr-744000162761923",
