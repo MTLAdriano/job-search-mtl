@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T20:29:39.349649Z",
-  "count": 188,
+  "updated": "2026-12-05T06:44:57.063793Z",
+  "count": 189,
   "jobs": [
     {
       "id": "lv-7391d6f7-4eae-415e-b18f-bd25ad8cfd2e",
@@ -430,6 +430,19 @@
       "created": "2026-11-30T16:21:02.530Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
+    },
+    {
+      "id": "lv-5dc237f2-d4dd-4175-8873-259eadadc356",
+      "title": "Financial Analyst - FP & A",
+      "company": "Cirque du Soleil",
+      "location": "New York City, NY",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/5dc237f2-d4dd-4175-8873-259eadadc356",
+      "created": "2026-11-30T15:22:52.676000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
     },
     {
       "id": "lv-42ff92a9-a2ce-409c-ada1-aaccda86d486",
