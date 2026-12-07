@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T22:41:01.178824Z",
-  "count": 189,
+  "updated": "2026-12-07T07:01:55.779703Z",
+  "count": 187,
   "jobs": [
     {
       "id": "lv-7391d6f7-4eae-415e-b18f-bd25ad8cfd2e",
@@ -1264,19 +1264,6 @@
       "source": "Gameloft Montreal"
     },
     {
-      "id": "sr-744000158230061",
-      "title": "2D Artist (Middle/Senior)",
-      "company": "Gameloft Montreal",
-      "location": "Ho Chi Minh City, vn",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000158230061",
-      "created": "2026-10-28T08:37:57.929Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "sr-744000158215559",
       "title": "Game Designer (Middle/Senior)",
       "company": "Gameloft Montreal",
@@ -1702,19 +1689,6 @@
       "salary_max": null,
       "url": "https://careers.smartrecruiters.com/Gameloft/744000153024449",
       "created": "2026-10-01T20:12:28.588Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
-      "id": "sr-744000152549019",
-      "title": "Senior Shader / Texture Artist",
-      "company": "Gameloft Montreal",
-      "location": "Brisbane, au",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000152549019",
-      "created": "2026-09-29T23:46:07.373Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
     },
