@@ -1,7 +1,98 @@
 {
-  "updated": "2026-12-07T07:01:55.779703Z",
-  "count": 187,
+  "updated": "2026-12-07T21:31:21.989580Z",
+  "count": 189,
   "jobs": [
+    {
+      "id": "sr-744000165833509",
+      "title": "Artiste de Prévisualisation - Manifestation d'intérêt",
+      "company": "Rodeo FX",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165833509",
+      "created": "2026-12-07T20:06:32.900Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000165833399",
+      "title": "Previsualization artist - Expression of interest",
+      "company": "Rodeo FX",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165833399",
+      "created": "2026-12-07T20:05:52.148Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "lv-ce4cec31-5fdf-4ca1-a25c-3c5cd85205e1",
+      "title": "Therapist - ALIZÉ",
+      "company": "Cirque du Soleil",
+      "location": "Berlin",
+      "description": "Therapist – Alizé, Theater Am Potsdamer Platz, Berlin \nPerformance Medicine\n \n \nThe Therapist will learn, demonstrate and deliver Performance Medicine department services while reporting operationally to the Head Therapist of Performance Medicine and the Artistic Director, as well as functionally to the Manager of Performance Medicine.\n \n \nThe Therapist will: \nRespect all arrangements and agreements made between Cirque du Soleil and other medical authorities and institutions in an ethical and pr",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/ce4cec31-5fdf-4ca1-a25c-3c5cd85205e1",
+      "created": "2026-12-07T16:36:33.051000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "sr-744000165779890",
+      "title": "Artiste DMP",
+      "company": "Rodeo FX",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165779890",
+      "created": "2026-12-07T15:23:30.578Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000165760770",
+      "title": "Embedded QA",
+      "company": "Gameloft Montreal",
+      "location": "Paris, fr",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000165760770",
+      "created": "2026-12-07T14:10:35.814Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
+    {
+      "id": "sr-744000165748041",
+      "title": "DMP Artist ",
+      "company": "Rodeo FX",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165748041",
+      "created": "2026-12-07T13:31:05.028Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000165707857",
+      "title": "Digital Project Manager (SEA & Pakistan)",
+      "company": "Gameloft Montreal",
+      "location": "Jakarta, id",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000165707857",
+      "created": "2026-12-07T09:52:47.157Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
     {
       "id": "lv-7391d6f7-4eae-415e-b18f-bd25ad8cfd2e",
       "title": "Directeur·rice de production | Director of Production",
@@ -79,19 +170,6 @@
       "created": "2026-12-04T13:54:29-05:00",
       "category": "Agence",
       "source": "Sid Lee"
-    },
-    {
-      "id": "sr-744000165198194",
-      "title": "Digital Project Manager (SEA & Pakistan)",
-      "company": "Gameloft Montreal",
-      "location": "Jakarta, id",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000165198194",
-      "created": "2026-12-04T09:56:22.367Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "sr-744000165180820",
@@ -235,19 +313,6 @@
       "created": "2026-12-02T15:54:06.615Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000164828133",
-      "title": "Embedded QA",
-      "company": "Gameloft Montreal",
-      "location": "Paris, fr",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000164828133",
-      "created": "2026-12-02T15:53:21.820Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "sr-744000164789039",
@@ -445,6 +510,19 @@
       "source": "Cirque du Soleil"
     },
     {
+      "id": "lv-e93d5f9c-843d-4e29-a3c1-67c253c51eec",
+      "title": "HR Manager",
+      "company": "Cirque du Soleil",
+      "location": "London",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/e93d5f9c-843d-4e29-a3c1-67c253c51eec",
+      "created": "2026-11-30T15:15:00.697000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
       "id": "lv-42ff92a9-a2ce-409c-ada1-aaccda86d486",
       "title": "Mécanicien - ALEGRIA | Mechanic - ALEGRIA",
       "company": "Cirque du Soleil",
@@ -521,19 +599,6 @@
       "created": "2026-11-24T23:21:33.459Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
-    },
-    {
-      "id": "lv-46984425-9c0a-4cf9-9079-f95c18ca2202",
-      "title": "Assistant.e chef.fe de gréeur – ECHO | Assistant Head of Rigging – ECHO",
-      "company": "Cirque du Soleil",
-      "location": "*En tournée | On tour",
-      "description": "Chef adjoint du département, gréage – Spectacles en tournée\nGréeur acrobatique\n* Il s’agit d’un poste à temps plein impliquant des tournées internationales. La personne retenue travaillera et voyagera dans plusieurs pays au sein d’une compagnie de tournée internationale où l’anglais est la langue de travail de la production — une maîtrise parfaite de l’anglais est donc requise pour exercer les fonctions liées à ce poste.*\nNous recherchons un adjoint au chef du département (« AHOD ») de gréage po",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/46984425-9c0a-4cf9-9079-f95c18ca2202",
-      "created": "2026-11-23T21:03:23.244000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
     },
     {
       "id": "sr-744000163286135",
@@ -727,19 +792,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/1ee6dd1a-ce61-40ef-b755-6f7c299976af",
       "created": "2026-11-17T16:40:36.548000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-431cf1f1-dc91-4da7-9e37-b41ac25eeaed",
-      "title": "On-Call Rigging Technician - 'O'",
-      "company": "Cirque du Soleil",
-      "location": "Las Vegas, NV",
-      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n___________________________________________________________________________\n",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/431cf1f1-dc91-4da7-9e37-b41ac25eeaed",
-      "created": "2026-11-17T16:32:11.904000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
@@ -1576,19 +1628,6 @@
       "source": "Gameloft Montreal"
     },
     {
-      "id": "lv-0f678cf3-7023-4795-b76f-9847ddf45fa8",
-      "title": "On-Call Rigging Technician - \"O\"",
-      "company": "Cirque du Soleil",
-      "location": "Las Vegas, NV",
-      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n___________________________________________________________________________\n",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/0f678cf3-7023-4795-b76f-9847ddf45fa8",
-      "created": "2026-10-09T19:03:22.503000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
       "id": "sr-744000153952949",
       "title": "シニア3D背景アーティスト",
       "company": "Keywords Studios",
@@ -1702,19 +1741,6 @@
       "salary_max": null,
       "url": "https://careers.smartrecruiters.com/Gameloft/744000152300130",
       "created": "2026-09-29T01:16:40.230Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
-      "id": "sr-744000150979240",
-      "title": "Senior Concept Artist",
-      "company": "Gameloft Montreal",
-      "location": "Bucharest, ro",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000150979240",
-      "created": "2026-09-22T09:35:34.144Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
     },
