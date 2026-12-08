@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-07T21:31:21.989580Z",
-  "count": 189,
+  "updated": "2026-12-08T10:18:56.262086Z",
+  "count": 191,
   "jobs": [
+    {
+      "id": "sr-744000165903439",
+      "title": "Audio Director",
+      "company": "Keywords Studios",
+      "location": "Melbourne, au",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/KeywordsStudios/744000165903439",
+      "created": "2026-12-08T04:04:12.055Z",
+      "category": "Gaming & Entertainment",
+      "source": "Keywords Studios"
+    },
+    {
+      "id": "lv-536b84e7-1968-478d-a67b-a72c7f428e05",
+      "title": "Technical Director - 'Auana",
+      "company": "Cirque du Soleil",
+      "location": "Honolulu, HI",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n______________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/536b84e7-1968-478d-a67b-a72c7f428e05",
+      "created": "2026-12-07T22:48:05.412000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
     {
       "id": "sr-744000165833509",
       "title": "Artiste de Prévisualisation - Manifestation d'intérêt",
