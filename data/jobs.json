@@ -1,7 +1,72 @@
 {
-  "updated": "2026-12-08T10:18:56.262086Z",
-  "count": 191,
+  "updated": "2026-12-08T23:17:08.244077Z",
+  "count": 186,
   "jobs": [
+    {
+      "id": "sr-744000166057725",
+      "title": "Layout Artist - Senior",
+      "company": "Rodeo FX",
+      "location": "Bengaluru, in",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000166057725",
+      "created": "2026-12-08T20:10:56.616Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "gh-8094131",
+      "title": "Gestionnaire de Projet Numérique - Digital Project Manager",
+      "company": "Sid Lee",
+      "location": "Montréal, Quebec, Canada",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=8094131",
+      "created": "2026-12-08T16:06:07-05:00",
+      "category": "Agence",
+      "source": "Sid Lee"
+    },
+    {
+      "id": "gh-8462957",
+      "title": "Conseiller.ère juridique / Legal Counsel - Canada",
+      "company": "Sid Lee",
+      "location": "Montréal, Quebec, Canada",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=8462957",
+      "created": "2026-12-08T09:50:07-05:00",
+      "category": "Agence",
+      "source": "Sid Lee"
+    },
+    {
+      "id": "gh-8463119",
+      "title": "Legal Counsel - Canada",
+      "company": "Sid Lee",
+      "location": "Toronto, Ontario, Canada",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=8463119",
+      "created": "2026-12-08T09:50:07-05:00",
+      "category": "Agence",
+      "source": "Sid Lee"
+    },
+    {
+      "id": "gh-6560640",
+      "title": "Designer UX - UX Designer",
+      "company": "Sid Lee",
+      "location": "Montréal, Quebec, Canada",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=6560640",
+      "created": "2026-12-08T09:41:37-05:00",
+      "category": "Agence",
+      "source": "Sid Lee"
+    },
     {
       "id": "sr-744000165903439",
       "title": "Audio Director",
@@ -68,19 +133,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "sr-744000165779890",
-      "title": "Artiste DMP",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165779890",
-      "created": "2026-12-07T15:23:30.578Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
       "id": "sr-744000165760770",
       "title": "Embedded QA",
       "company": "Gameloft Montreal",
@@ -92,19 +144,6 @@
       "created": "2026-12-07T14:10:35.814Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
-    },
-    {
-      "id": "sr-744000165748041",
-      "title": "DMP Artist ",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165748041",
-      "created": "2026-12-07T13:31:05.028Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
     },
     {
       "id": "sr-744000165707857",
@@ -159,19 +198,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "gh-6560640",
-      "title": "Designer UX - UX Designer",
-      "company": "Sid Lee",
-      "location": "Montréal, Quebec, Canada",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=6560640",
-      "created": "2026-12-04T14:02:59-05:00",
-      "category": "Agence",
-      "source": "Sid Lee"
-    },
-    {
       "id": "gh-7395541",
       "title": "Analyste financier.ère Senior - Senior Financial Analyst",
       "company": "Sid Lee",
@@ -181,19 +207,6 @@
       "salary_max": null,
       "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=7395541",
       "created": "2026-12-04T14:00:35-05:00",
-      "category": "Agence",
-      "source": "Sid Lee"
-    },
-    {
-      "id": "gh-8094131",
-      "title": "Gestionnaire de projet numérique - Digital Project Manager",
-      "company": "Sid Lee",
-      "location": "Montréal, Quebec, Canada",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=8094131",
-      "created": "2026-12-04T13:54:29-05:00",
       "category": "Agence",
       "source": "Sid Lee"
     },
@@ -313,6 +326,19 @@
       "created": "2026-12-03T11:37:11-05:00",
       "category": "Agence",
       "source": "Sid Lee"
+    },
+    {
+      "id": "lv-69e21614-b007-401c-9e64-7aeaacf5e69a",
+      "title": "Directeur.trice de l'entraînement | Director of Coaching",
+      "company": "Cirque du Soleil",
+      "location": "Montréal, QC",
+      "description": "Directeur.trice de l'entraînement\nCréations et productions\nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission\nDepuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos product",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/69e21614-b007-401c-9e64-7aeaacf5e69a",
+      "created": "2026-12-02T22:01:31.920000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
     },
     {
       "id": "sr-744000164828949",
@@ -521,19 +547,6 @@
       "created": "2026-11-30T16:21:02.530Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
-    },
-    {
-      "id": "lv-5dc237f2-d4dd-4175-8873-259eadadc356",
-      "title": "Financial Analyst - FP & A",
-      "company": "Cirque du Soleil",
-      "location": "New York City, NY",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/5dc237f2-d4dd-4175-8873-259eadadc356",
-      "created": "2026-11-30T15:22:52.676000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
     },
     {
       "id": "lv-e93d5f9c-843d-4e29-a3c1-67c253c51eec",
@@ -1446,32 +1459,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "sr-744000157898193",
-      "title": "Superviseur.e de composition d’images",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000157898193",
-      "created": "2026-10-26T19:22:15.668Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000157898089",
-      "title": "Compositing Supervisor",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000157898089",
-      "created": "2026-10-26T19:21:49.250Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
       "id": "sr-744000157197189",
       "title": "Superviseur.e d'effets (FX)",
       "company": "Rodeo FX",
@@ -1563,19 +1550,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "sr-744000156541495",
-      "title": "Video Editor & Motion Designer",
-      "company": "Gameloft Montreal",
-      "location": "Bucharest, ro",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000156541495",
-      "created": "2026-10-20T12:16:58.540Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "lv-e2bf9371-7de8-4f8b-b821-aea7c5090f23",
       "title": "Director of Commercial Finance - Americas",
       "company": "Cirque du Soleil",
@@ -1587,19 +1561,6 @@
       "created": "2026-10-19T20:29:53.400000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
-    },
-    {
-      "id": "sr-744000155935130",
-      "title": "Video Artist",
-      "company": "Gameloft Montreal",
-      "location": "Bucharest, ro",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000155935130",
-      "created": "2026-10-16T08:22:57.397Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "sr-744000155854169",
@@ -1847,19 +1808,6 @@
       "created": "2026-09-14T06:39:06.233Z",
       "category": "Gaming & Entertainment",
       "source": "Keywords Studios"
-    },
-    {
-      "id": "lv-f21e0b6e-22f8-4b93-8be6-2aa6d7750162",
-      "title": "Technicien.ne – Paie | Technician – Payroll",
-      "company": "Cirque du Soleil",
-      "location": "Montréal, QC",
-      "description": "Technicien.ne – Paie\nFinance et Comptabilité\nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission\nDepuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos productions à venir à",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/f21e0b6e-22f8-4b93-8be6-2aa6d7750162",
-      "created": "2026-09-09T18:39:06.883000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
     },
     {
       "id": "sr-744000148405609",
@@ -2406,19 +2354,6 @@
       "created": "2026-05-22T14:25:58.879000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
-    },
-    {
-      "id": "sr-744000127486505",
-      "title": "DevOps pour infrastructure cloud - DevOps for Cloud Infrastructure",
-      "company": "Gameloft Montreal",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000127486505",
-      "created": "2026-05-20T17:02:49.164Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "sr-744000113045937",
