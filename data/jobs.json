@@ -1,7 +1,46 @@
 {
-  "updated": "2026-12-08T23:17:08.244077Z",
-  "count": 186,
+  "updated": "2026-12-09T10:22:17.848274Z",
+  "count": 189,
   "jobs": [
+    {
+      "id": "sr-744000166117894",
+      "title": "3D Animator (Middle/Senior)",
+      "company": "Gameloft Montreal",
+      "location": "Ho Chi Minh City, vn",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000166117894",
+      "created": "2026-12-09T02:51:01.576Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
+    {
+      "id": "lv-0ff4b01a-1617-4b02-b468-465abb71e0a2",
+      "title": "Senior Digital Marketing Manager – Americas Resident Shows",
+      "company": "Cirque du Soleil",
+      "location": "Las Vegas, NV",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n \n__________________________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/0ff4b01a-1617-4b02-b468-465abb71e0a2",
+      "created": "2026-12-09T01:50:43.594000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "sr-744000166105761",
+      "title": "AI Engineer Intern (Project: Talking Toy)",
+      "company": "Gameloft Montreal",
+      "location": "Ho Chi Minh City, vn",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000166105761",
+      "created": "2026-12-09T01:49:55.703Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
     {
       "id": "sr-744000166057725",
       "title": "Layout Artist - Senior",
@@ -120,6 +159,19 @@
       "source": "Rodeo FX"
     },
     {
+      "id": "lv-30d5c022-1056-4571-ac8a-8e4b5ddc95de",
+      "title": "Sales Manager – 'Auana",
+      "company": "Cirque du Soleil",
+      "location": "Honolulu, HI",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/30d5c022-1056-4571-ac8a-8e4b5ddc95de",
+      "created": "2026-12-07T19:48:37.600000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
       "id": "lv-ce4cec31-5fdf-4ca1-a25c-3c5cd85205e1",
       "title": "Therapist - ALIZÉ",
       "company": "Cirque du Soleil",
@@ -142,19 +194,6 @@
       "salary_max": null,
       "url": "https://careers.smartrecruiters.com/Gameloft/744000165760770",
       "created": "2026-12-07T14:10:35.814Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
-      "id": "sr-744000165707857",
-      "title": "Digital Project Manager (SEA & Pakistan)",
-      "company": "Gameloft Montreal",
-      "location": "Jakarta, id",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000165707857",
-      "created": "2026-12-07T09:52:47.157Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
     },
