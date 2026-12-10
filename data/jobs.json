@@ -1,7 +1,85 @@
 {
-  "updated": "2026-12-09T10:22:17.848274Z",
-  "count": 189,
+  "updated": "2026-12-10T02:37:29.289859Z",
+  "count": 190,
   "jobs": [
+    {
+      "id": "lv-fd37337a-e2b7-4ac8-853d-05daaf95b136",
+      "title": "Sous-chef - OVO | Sous Chef - OVO",
+      "company": "Cirque du Soleil",
+      "location": "*En tournée | On tour",
+      "description": "Sous-chef – Spectacles en tournée\nServices alimentaires\n \n \n \n* Veuillez noter que ce poste implique de voyager à l'international à temps plein et de travailler à l'étranger. *\n \n \nNous recherchons un sous-chef compétent et polyvalent pour soutenir les opérations culinaires d’un spectacle en tournée. Sous la direction du chef de cuisine, le sous-chef agit à titre de bras droit de la cuisine du spectacle en tournée, en apportant son soutien aux opérations culinaires, à la réalisation des menus, à",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/fd37337a-e2b7-4ac8-853d-05daaf95b136",
+      "created": "2026-12-10T01:07:25.760000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-1a473dba-2599-430b-bb14-5a0a0045fce2",
+      "title": "Gestionnaire du bureau de tournée - Spectacles de tournée sous chapiteau | Tour Office Manager - Big Top Touring Shows",
+      "company": "Cirque du Soleil",
+      "location": "*En tournée | On tour",
+      "description": "Gestionnaire du bureau de tournée - Spectacles de tournée sous chapiteau\nOpérations de tournée\n* Il s’agit d’un poste à temps plein au sein d’une tournée internationale. La personne retenue travaillera et voyagera dans plusieurs pays avec une compagnie de tournée internationale dont la langue de travail de la production est l’anglais. La maîtrise de l’anglais est requise pour exercer les fonctions de ce poste. *\nLe ou la gestionnaire du bureau de tournée coordonne les services administratifs et ",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/1a473dba-2599-430b-bb14-5a0a0045fce2",
+      "created": "2026-12-10T00:59:45.477000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-4660dd7b-5f5e-428d-be89-9726869510c9",
+      "title": "Gestionnaire du bureau de tournée - Spectacles de tournée dans les arénas | Tour Office Manager - Arena Touring Show",
+      "company": "Cirque du Soleil",
+      "location": "*En tournée | On tour",
+      "description": "Gestionnaire du bureau de tournée - Spectacles de tournée dans les arénas\nOpérations de tournée\n* Il s’agit d’un poste à temps plein au sein d’une tournée internationale. La personne retenue travaillera et voyagera dans plusieurs pays avec une compagnie de tournée internationale dont la langue de travail de la production est l’anglais. La maîtrise de l’anglais est requise pour exercer les fonctions de ce poste. *\nLe ou la gestionnaire du bureau de tournée coordonne les services administratifs et",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/4660dd7b-5f5e-428d-be89-9726869510c9",
+      "created": "2026-12-10T00:50:58.803000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-443415f6-06af-4a1c-8d58-01ea2447ffea",
+      "title": "Chef·fe - Systèmes Talent | Manager - Talent Systems",
+      "company": "Cirque du Soleil",
+      "location": "Montréal, QC",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/443415f6-06af-4a1c-8d58-01ea2447ffea",
+      "created": "2026-12-09T21:37:32.201000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-a3068b81-7d09-4cee-aca5-b4aae394041b",
+      "title": "On-Call Aquatics Technician - \"O\"",
+      "company": "Cirque du Soleil",
+      "location": "Las Vegas, NV",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/a3068b81-7d09-4cee-aca5-b4aae394041b",
+      "created": "2026-12-09T19:31:00.529000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "sr-744000166258900",
+      "title": "Imaging & Color Specialist",
+      "company": "Rodeo FX",
+      "location": "Bengaluru, in",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000166258900",
+      "created": "2026-12-09T15:35:22.574Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
     {
       "id": "sr-744000166117894",
       "title": "3D Animator (Middle/Senior)",
@@ -199,10 +277,10 @@
     },
     {
       "id": "lv-7391d6f7-4eae-415e-b18f-bd25ad8cfd2e",
-      "title": "Directeur·rice de production | Director of Production",
+      "title": "Directeur·trice de production | Production Manager",
       "company": "Cirque du Soleil",
       "location": "Montréal, QC",
-      "description": "Directeur·rice de production\nCréation et production\nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission Depuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos productions à ",
+      "description": "Directeur·trice de production\nCréation et production\nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission Depuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos productions à",
       "salary_min": null,
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/7391d6f7-4eae-415e-b18f-bd25ad8cfd2e",
@@ -212,7 +290,7 @@
     },
     {
       "id": "lv-1702e2af-a284-4e3c-bca8-99dd3974adc2",
-      "title": "Producteur·trice délégué·e | Executive Producer",
+      "title": "Producteur·trice délégué·e | Line Producer",
       "company": "Cirque du Soleil",
       "location": "Montréal, QC",
       "description": "Producteur·rice délégué·e\nCréation et production\nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission Depuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos productions à ven",
@@ -225,10 +303,10 @@
     },
     {
       "id": "lv-df01043a-01c8-45ca-8026-dfb0f13cad2b",
-      "title": "Directeur·rice technique | Technical Director",
+      "title": "Directeur·trice technique (Production) | Technical Director (Production)",
       "company": "Cirque du Soleil",
       "location": "Montréal, QC",
-      "description": " Directeur Technique\nCréation et production\nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission Depuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos productions à venir à ",
+      "description": " Directeur.trice Technique (Production)\nCréation et production\nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission Depuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos pro",
       "salary_min": null,
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/df01043a-01c8-45ca-8026-dfb0f13cad2b",
@@ -586,19 +664,6 @@
       "created": "2026-11-30T16:21:02.530Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
-    },
-    {
-      "id": "lv-e93d5f9c-843d-4e29-a3c1-67c253c51eec",
-      "title": "HR Manager",
-      "company": "Cirque du Soleil",
-      "location": "London",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/e93d5f9c-843d-4e29-a3c1-67c253c51eec",
-      "created": "2026-11-30T15:15:00.697000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
     },
     {
       "id": "lv-42ff92a9-a2ce-409c-ada1-aaccda86d486",
@@ -1485,45 +1550,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "lv-3cfa8ef4-18ad-42eb-8c7d-8a7be28a01cb",
-      "title": "Assistant Wardrobe - Paw Patrol Live! A Mighty Adventure",
-      "company": "Cirque du Soleil",
-      "location": "On tour",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/3cfa8ef4-18ad-42eb-8c7d-8a7be28a01cb",
-      "created": "2026-10-26T21:54:24.924000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "sr-744000157197189",
-      "title": "Superviseur.e d'effets (FX)",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000157197189",
-      "created": "2026-10-22T17:34:24.518Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000157195420",
-      "title": "FX Supervisor",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000157195420",
-      "created": "2026-10-22T17:30:27.228Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
       "id": "sr-744000157147935",
       "title": "Gestionnaire des incitatifs fiscaux R&D (RS&DE)",
       "company": "Rodeo FX",
@@ -2055,19 +2081,6 @@
       "created": "2026-08-20T10:26:16.993Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
-    },
-    {
-      "id": "lv-47e03d4e-c58f-472a-b4bf-ba28d7b5ed95",
-      "title": "Vice-président(e), Marketing & Billetterie – Spectacles internationaux et Amériques | Vice President Marketing & Ticketing – International & Americas Shows",
-      "company": "Cirque du Soleil",
-      "location": "Las Vegas, NV",
-      "description": "Vice-président(e), Marketing & billetterie – Spectacles internationaux et Amériques (tournées et résidences)\nVentes, Marketing et Communications\nTemps Plein\n \n \nLieu : Montréal (siège social), Londres (pôle international) ou Las Vegas (pôle Amériques)\nRelève de : Chef de la direction marketing (CMO)\nPortée : Marketing des spectacles et génération de la demande dans tous les marchés internationaux (Europe, Royaume-Uni, Moyen-Orient, Afrique, Asie-Pacifique et Océanie) ainsi que dans les Amériques",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/47e03d4e-c58f-472a-b4bf-ba28d7b5ed95",
-      "created": "2026-08-14T19:28:10.724000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
     },
     {
       "id": "sr-744000143396449",
