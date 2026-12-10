@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-10T02:37:29.289859Z",
-  "count": 190,
+  "updated": "2026-12-10T19:20:47.947950Z",
+  "count": 191,
   "jobs": [
+    {
+      "id": "sr-744000166501168",
+      "title": "3D Modeling Artist - Senior",
+      "company": "Rodeo FX",
+      "location": "Bengaluru, in",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000166501168",
+      "created": "2026-12-10T17:15:08.815Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000166492467",
+      "title": "Artiste de Capture - Capture Artist",
+      "company": "Gameloft Montreal",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000166492467",
+      "created": "2026-12-10T16:53:33.782Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
+    {
+      "id": "lv-fa412c00-05f7-45f1-a845-0277d9d16e91",
+      "title": "Lighting Technician - Drawn to Life",
+      "company": "Cirque du Soleil",
+      "location": "Orlando, FL",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n\n________________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/fa412c00-05f7-45f1-a845-0277d9d16e91",
+      "created": "2026-12-10T15:07:46.441000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "sr-744000166452679",
+      "title": "Digital Project Manager",
+      "company": "Gameloft Montreal",
+      "location": "Madrid, es",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000166452679",
+      "created": "2026-12-10T13:56:46.380Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
     {
       "id": "lv-fd37337a-e2b7-4ac8-853d-05daaf95b136",
       "title": "Sous-chef - OVO | Sous Chef - OVO",
@@ -1329,19 +1381,6 @@
       "source": "Gameloft Montreal"
     },
     {
-      "id": "sr-744000159607510",
-      "title": "Narrative Designer (DISNEY DREAMLIGHT VALLEY)",
-      "company": "Gameloft Montreal",
-      "location": "Lviv, ua",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000159607510",
-      "created": "2026-11-04T11:23:31.984Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "lv-ae5d9c09-beba-450f-89d2-fece34d4225e",
       "title": "Musical Instrument Technician (MIT) - Blue Man Group",
       "company": "Cirque du Soleil",
@@ -1810,19 +1849,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "sr-744000150674086",
-      "title": "Game Producer",
-      "company": "Gameloft Montreal",
-      "location": "Sofia, bg",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000150674086",
-      "created": "2026-09-21T11:58:46.876Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "sr-744000150435360",
       "title": "Compositing Supervisor",
       "company": "Rodeo FX",
@@ -2042,19 +2068,6 @@
       "created": "2026-08-27T14:37:12-04:00",
       "category": "Agence",
       "source": "Sid Lee"
-    },
-    {
-      "id": "sr-744000145604539",
-      "title": "Artiste en animation graphique (Marketing) Contrat Temporaire - Motion Designer (Marketing) Temporary Contract",
-      "company": "Gameloft Montreal",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000145604539",
-      "created": "2026-08-25T21:22:43.158Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "sr-744000144606399",
