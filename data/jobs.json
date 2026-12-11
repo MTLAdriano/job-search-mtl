@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-10T19:20:47.947950Z",
-  "count": 191,
+  "updated": "2026-12-11T10:00:38.135133Z",
+  "count": 192,
   "jobs": [
+    {
+      "id": "sr-744000166548929",
+      "title": "Game Producer",
+      "company": "Gameloft Montreal",
+      "location": "Brisbane, au",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000166548929",
+      "created": "2026-12-10T23:26:14.155Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
+    {
+      "id": "sr-744000166548399",
+      "title": "Artiste de Capture - Capture Artist",
+      "company": "Gameloft Montreal",
+      "location": "Montreal, ca",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/Gameloft/744000166548399",
+      "created": "2026-12-10T23:13:21.349Z",
+      "category": "Gaming & Entertainment",
+      "source": "Gameloft Montreal"
+    },
+    {
+      "id": "lv-b01990df-2600-455b-91e2-aebb820f7c93",
+      "title": "Marketing Manager – Las Vegas Resident Shows",
+      "company": "Cirque du Soleil",
+      "location": "Las Vegas, NV",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n____________________________________________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/b01990df-2600-455b-91e2-aebb820f7c93",
+      "created": "2026-12-10T22:59:48.786000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-790e1457-070e-429f-9b58-7b89746cf6c5",
+      "title": "Digital Marketing Manager – Resident Shows",
+      "company": "Cirque du Soleil",
+      "location": "Las Vegas, NV",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n_______________________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/790e1457-070e-429f-9b58-7b89746cf6c5",
+      "created": "2026-12-10T22:42:58.539000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
     {
       "id": "sr-744000166501168",
       "title": "3D Modeling Artist - Senior",
@@ -14,19 +66,6 @@
       "created": "2026-12-10T17:15:08.815Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000166492467",
-      "title": "Artiste de Capture - Capture Artist",
-      "company": "Gameloft Montreal",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000166492467",
-      "created": "2026-12-10T16:53:33.782Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "lv-fa412c00-05f7-45f1-a845-0277d9d16e91",
@@ -103,6 +142,19 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/443415f6-06af-4a1c-8d58-01ea2447ffea",
       "created": "2026-12-09T21:37:32.201000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-7d84cb9c-2e7b-4e38-9c13-ffdbd6d24f3a",
+      "title": "Director, Marketing and Sales",
+      "company": "Cirque du Soleil",
+      "location": "Las Vegas, NV",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/7d84cb9c-2e7b-4e38-9c13-ffdbd6d24f3a",
+      "created": "2026-12-09T20:35:43.099000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
@@ -469,19 +521,6 @@
       "created": "2026-12-03T14:43:30.614000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
-    },
-    {
-      "id": "sr-744000165045900",
-      "title": "Lead Product Manager - Asphalt Legends",
-      "company": "Gameloft Montreal",
-      "location": "Barcelona, es",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000165045900",
-      "created": "2026-12-03T13:48:39.117Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "gh-8438250",
@@ -1784,19 +1823,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "lv-993f40d6-9cd6-4c8d-928b-74d25299d6d8",
-      "title": "On-Call Carpentry/Props Technician - ‘Auana",
-      "company": "Cirque du Soleil",
-      "location": "Honolulu, HI",
-      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n______________________________________\n",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/993f40d6-9cd6-4c8d-928b-74d25299d6d8",
-      "created": "2026-10-02T16:40:35.427000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
       "id": "sr-744000153024427",
       "title": "[Disney Dreamlight Valley PC/Console] Artiste technique - Technical Artist",
       "company": "Gameloft Montreal",
@@ -1871,19 +1897,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/9174062a-5e1c-4527-bf0d-e67ed84a0654",
       "created": "2026-09-17T21:13:28.408000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-8b4afe97-4fbc-47b5-949a-13c7cf74a724",
-      "title": "Manager, Partnership Strategy",
-      "company": "Cirque du Soleil",
-      "location": "New York City, NY",
-      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n \n______________________________________________________________________________\n",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/8b4afe97-4fbc-47b5-949a-13c7cf74a724",
-      "created": "2026-09-16T23:37:18.634000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
