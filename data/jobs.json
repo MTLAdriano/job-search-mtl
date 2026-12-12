@@ -1,7 +1,98 @@
 {
-  "updated": "2026-12-11T10:00:38.135133Z",
-  "count": 192,
+  "updated": "2026-12-12T05:27:02.691408Z",
+  "count": 193,
   "jobs": [
+    {
+      "id": "lv-0ae6cd5a-92a8-4948-a0b3-ef16cab6d42b",
+      "title": "​​Head Electrician (Touring)​ – Paw Patrol Live! A Mighty Adventure",
+      "company": "Cirque du Soleil",
+      "location": "On tour",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n___________________________________________________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/0ae6cd5a-92a8-4948-a0b3-ef16cab6d42b",
+      "created": "2026-12-12T00:23:40.382000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-e2f8b871-c08d-4193-92a3-ee155947b572",
+      "title": "​​Head Audio (Touring)​ – Paw Patrol Live! A Mighty Adventure",
+      "company": "Cirque du Soleil",
+      "location": "On tour",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n________________________________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/e2f8b871-c08d-4193-92a3-ee155947b572",
+      "created": "2026-12-12T00:16:03.280000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "sr-744000166721612",
+      "title": "Matchmove Artist",
+      "company": "Rodeo FX",
+      "location": "Bengaluru, in",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000166721612",
+      "created": "2026-12-11T18:38:34.463Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000166718187",
+      "title": "Digital Matte Painting Artist",
+      "company": "Rodeo FX",
+      "location": "Bengaluru, in",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000166718187",
+      "created": "2026-12-11T18:24:08.246Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000166683534",
+      "title": "Environment Artist",
+      "company": "Rodeo FX",
+      "location": "Bengaluru, in",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000166683534",
+      "created": "2026-12-11T15:23:14.670Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "gh-8477448",
+      "title": "Designer UI - UI Designer",
+      "company": "Sid Lee",
+      "location": "Montréal, Quebec, Canada",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=8477448",
+      "created": "2026-12-11T15:19:39-05:00",
+      "category": "Agence",
+      "source": "Sid Lee"
+    },
+    {
+      "id": "sr-744000166680929",
+      "title": "Grooming Artist",
+      "company": "Rodeo FX",
+      "location": "Bengaluru, in",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000166680929",
+      "created": "2026-12-11T15:07:46.988Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
     {
       "id": "sr-744000166548929",
       "title": "Game Producer",
@@ -493,19 +584,6 @@
       "salary_max": null,
       "url": "https://careers.smartrecruiters.com/RodeoFX/744000165073722",
       "created": "2026-12-03T15:40:04.017Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000165066224",
-      "title": "VFX Producer - Senior",
-      "company": "Rodeo FX",
-      "location": "Bengaluru, in",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165066224",
-      "created": "2026-12-03T15:05:45.582Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
     },
@@ -1134,19 +1212,6 @@
       "source": "Sid Lee"
     },
     {
-      "id": "gh-8023709",
-      "title": "Développeur.euse Full stack - Adobe Experience Manager (AEM) ",
-      "company": "Sid Lee",
-      "location": "Montréal, Quebec, Canada",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=8023709",
-      "created": "2026-11-16T10:12:12-05:00",
-      "category": "Agence",
-      "source": "Sid Lee"
-    },
-    {
       "id": "sr-744000161564940",
       "title": "Senior Maya Technical Director (TD) - 6 Month Contract",
       "company": "Rodeo FX",
@@ -1169,32 +1234,6 @@
       "salary_max": null,
       "url": "https://careers.smartrecruiters.com/RodeoFX/744000161564259",
       "created": "2026-11-13T19:31:03.672Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000161561439",
-      "title": "Directeur Technique Katana Senior - Contrat de 6 mois",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000161561439",
-      "created": "2026-11-13T19:11:44.050Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000161557124",
-      "title": "Senior Katana Technical Director (TD) - 6 Month Contract",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000161557124",
-      "created": "2026-11-13T19:07:38.099Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
     },
@@ -1234,19 +1273,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/639cf74b-6b61-4bc8-a314-445bf179ccbc",
       "created": "2026-11-12T17:05:24.963000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-b3635a1e-6683-4511-842f-0a6260bcd738",
-      "title": "Ticket Agent – 'Auana",
-      "company": "Cirque du Soleil",
-      "location": "Honolulu, HI",
-      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n\n___________________________\n",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/b3635a1e-6683-4511-842f-0a6260bcd738",
-      "created": "2026-11-10T01:30:44.473000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
@@ -1457,19 +1483,6 @@
       "created": "2026-11-02T21:31:08.393000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
-    },
-    {
-      "id": "sr-744000159238029",
-      "title": "Python Software Developer",
-      "company": "Rodeo FX",
-      "location": "Bengaluru, in",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000159238029",
-      "created": "2026-11-02T20:51:40.673Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
     },
     {
       "id": "sr-744000159232300",
