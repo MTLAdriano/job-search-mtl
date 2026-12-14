@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T12:22:40.193023Z",
-  "count": 193,
+  "updated": "2026-12-14T06:10:41.562058Z",
+  "count": 188,
   "jobs": [
     {
       "id": "lv-0ae6cd5a-92a8-4948-a0b3-ef16cab6d42b",
@@ -300,19 +300,6 @@
       "created": "2026-12-09T01:50:43.594000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
-    },
-    {
-      "id": "sr-744000166105761",
-      "title": "AI Engineer Intern (Project: Talking Toy)",
-      "company": "Gameloft Montreal",
-      "location": "Ho Chi Minh City, vn",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000166105761",
-      "created": "2026-12-09T01:49:55.703Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "sr-744000166057725",
@@ -1290,32 +1277,6 @@
       "source": "Sid Lee"
     },
     {
-      "id": "sr-744000160547109",
-      "title": "3D Environment Artist (Middle/Senior)",
-      "company": "Gameloft Montreal",
-      "location": "Ho Chi Minh City, vn",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000160547109",
-      "created": "2026-11-09T07:54:24.243Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
-      "id": "sr-744000160546829",
-      "title": "3D Character Artist (Middle/Senior)",
-      "company": "Gameloft Montreal",
-      "location": "Ho Chi Minh City, vn",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000160546829",
-      "created": "2026-11-09T07:52:10.176Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "lv-6d1e5d61-c1d8-4820-b862-8546d0b46a68",
       "title": "Directeur.trice artistique – LUDO | Artistic Director – LUDO",
       "company": "Cirque du Soleil",
@@ -1377,19 +1338,6 @@
       "salary_max": null,
       "url": "https://careers.smartrecruiters.com/Gameloft/744000160245731",
       "created": "2026-11-06T15:56:16.121Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
-      "id": "sr-744000160160819",
-      "title": "3D Technical Artist",
-      "company": "Gameloft Montreal",
-      "location": "Ho Chi Minh City, vn",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000160160819",
-      "created": "2026-11-06T10:09:29.278Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
     },
@@ -1756,19 +1704,6 @@
       "created": "2026-10-15T13:31:50.587Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000155431629",
-      "title": "Division Principal Game Programmer (Unreal Engine, AI)",
-      "company": "Gameloft Montreal",
-      "location": "Ho Chi Minh City, vn",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000155431629",
-      "created": "2026-10-14T07:51:53.340Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "sr-744000153952949",
