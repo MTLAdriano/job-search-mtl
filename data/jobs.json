@@ -1,7 +1,46 @@
 {
-  "updated": "2026-12-14T06:10:41.562058Z",
-  "count": 188,
+  "updated": "2026-12-15T04:41:01.460722Z",
+  "count": 183,
   "jobs": [
+    {
+      "id": "lv-e38e64cb-7cee-4927-b1e7-6d520a0f0d64",
+      "title": "On-Call Wardrobe Technician – Michael Jackson ONE",
+      "company": "Cirque du Soleil",
+      "location": "Las Vegas, NV",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n_____________________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/e38e64cb-7cee-4927-b1e7-6d520a0f0d64",
+      "created": "2026-12-15T00:59:22.376000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-903656a5-14f2-4620-8513-130bdb9f69e4",
+      "title": "On-Call Props Technician – Michael Jackson ONE",
+      "company": "Cirque du Soleil",
+      "location": "Las Vegas, NV",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n\n____________________________________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/903656a5-14f2-4620-8513-130bdb9f69e4",
+      "created": "2026-12-15T00:55:05.985000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-6c4a5957-0eaf-4a53-98ac-164b4ad3dd2c",
+      "title": "On-Call Aquatics Technician - \"O\"",
+      "company": "Cirque du Soleil",
+      "location": "Las Vegas, NV",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/6c4a5957-0eaf-4a53-98ac-164b4ad3dd2c",
+      "created": "2026-12-15T00:42:18.335000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
     {
       "id": "lv-0ae6cd5a-92a8-4948-a0b3-ef16cab6d42b",
       "title": "​​Head Electrician (Touring)​ – Paw Patrol Live! A Mighty Adventure",
@@ -172,19 +211,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "sr-744000166452679",
-      "title": "Digital Project Manager",
-      "company": "Gameloft Montreal",
-      "location": "Madrid, es",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000166452679",
-      "created": "2026-12-10T13:56:46.380Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "lv-fd37337a-e2b7-4ac8-853d-05daaf95b136",
       "title": "Sous-chef - OVO | Sous Chef - OVO",
       "company": "Cirque du Soleil",
@@ -246,19 +272,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/7d84cb9c-2e7b-4e38-9c13-ffdbd6d24f3a",
       "created": "2026-12-09T20:35:43.099000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-a3068b81-7d09-4cee-aca5-b4aae394041b",
-      "title": "On-Call Aquatics Technician - \"O\"",
-      "company": "Cirque du Soleil",
-      "location": "Las Vegas, NV",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/a3068b81-7d09-4cee-aca5-b4aae394041b",
-      "created": "2026-12-09T19:31:00.529000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
@@ -939,19 +952,6 @@
       "source": "Sid Lee"
     },
     {
-      "id": "sr-744000163205089",
-      "title": "Project Manager - BI",
-      "company": "Gameloft Montreal",
-      "location": "Bucharest, ro",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000163205089",
-      "created": "2026-11-23T11:56:30.924Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "sr-744000162807799",
       "title": "Artiste GenFX",
       "company": "Rodeo FX",
@@ -1054,32 +1054,6 @@
       "created": "2026-11-18T09:05:46.882Z",
       "category": "Gaming & Entertainment",
       "source": "Gameloft Montreal"
-    },
-    {
-      "id": "lv-8316c5e1-bc35-4911-ae95-584f1905e011",
-      "title": "Head of Props - PAW Patrol Live! A Mighty Adventure",
-      "company": "Cirque du Soleil",
-      "location": "On tour",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/8316c5e1-bc35-4911-ae95-584f1905e011",
-      "created": "2026-11-17T16:57:53.760000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-904f8395-5a26-4b82-b98d-008ef0c1d3a8",
-      "title": "Assistant Props - PAW Patrol Live! A Mighty Adventure",
-      "company": "Cirque du Soleil",
-      "location": "On tour",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/904f8395-5a26-4b82-b98d-008ef0c1d3a8",
-      "created": "2026-11-17T16:50:20.107000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
     },
     {
       "id": "lv-1ee6dd1a-ce61-40ef-b755-6f7c299976af",
@@ -1342,19 +1316,6 @@
       "source": "Gameloft Montreal"
     },
     {
-      "id": "lv-a8f8d1ea-ba35-4d49-8586-b43e877bd24f",
-      "title": "On-Call Props Technician - Blue Man Group",
-      "company": "Cirque du Soleil",
-      "location": "Orlando, FL",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/a8f8d1ea-ba35-4d49-8586-b43e877bd24f",
-      "created": "2026-11-05T20:33:36.597000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
       "id": "lv-d0941c18-4713-4b9b-a4f8-862c0afe4ee1",
       "title": "Director of Commercial Sponsorship - Americas",
       "company": "Cirque du Soleil",
@@ -1418,19 +1379,6 @@
       "created": "2026-11-03T11:46:31-05:00",
       "category": "Agence",
       "source": "Sid Lee"
-    },
-    {
-      "id": "lv-59fcc1a3-66ac-4fb5-a520-97fb0ce2cbf6",
-      "title": "On-Call Carpentry Technician – Blue Man Group Orlando",
-      "company": "Cirque du Soleil",
-      "location": "Orlando, FL",
-      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n________________________________________\n",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/59fcc1a3-66ac-4fb5-a520-97fb0ce2cbf6",
-      "created": "2026-11-02T21:31:08.393000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
     },
     {
       "id": "sr-744000159232300",
@@ -2367,19 +2315,6 @@
       "created": "2026-06-03T03:20:29.087Z",
       "category": "Gaming & Entertainment",
       "source": "Keywords Studios"
-    },
-    {
-      "id": "lv-e11a0ca0-f549-4ac8-b3b5-93b30e433a76",
-      "title": "Head of Department, Rigging – LUDO",
-      "company": "Cirque du Soleil",
-      "location": "Nuevo Nayarit",
-      "description": "Chef.fe de département, gréeur – LUDO\n\nGréage acrobatique\n\nPostes permanent\n\n \n\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire. \n\n \n\nNOTRE MISSION\n\nDepuis 1984, Le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l’imaginaire et surprendre les spectateurs! L’innovation et la créativité sont au cœur de nos spectacles et continueront de transcender no",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/e11a0ca0-f549-4ac8-b3b5-93b30e433a76",
-      "created": "2026-05-22T14:25:58.879000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
     },
     {
       "id": "sr-744000113045937",
