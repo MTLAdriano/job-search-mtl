@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T03:32:43.021373Z",
-  "count": 183,
+  "updated": "2026-12-16T15:09:54.783473Z",
+  "count": 174,
   "jobs": [
     {
       "id": "sr-744000167086779",
@@ -146,19 +146,6 @@
       "source": "Rodeo FX"
     },
     {
-      "id": "sr-744000166548929",
-      "title": "Game Producer",
-      "company": "Gameloft Montreal",
-      "location": "Brisbane, au",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000166548929",
-      "created": "2026-12-10T23:26:14.155Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "sr-744000166548399",
       "title": "Artiste de Capture - Capture Artist",
       "company": "Gameloft Montreal",
@@ -300,19 +287,6 @@
       "created": "2026-12-09T15:35:22.574Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000166117894",
-      "title": "3D Animator (Middle/Senior)",
-      "company": "Gameloft Montreal",
-      "location": "Ho Chi Minh City, vn",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000166117894",
-      "created": "2026-12-09T02:51:01.576Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "lv-0ff4b01a-1617-4b02-b468-465abb71e0a2",
@@ -1017,32 +991,6 @@
       "source": "Rodeo FX"
     },
     {
-      "id": "sr-744000162478759",
-      "title": "Sound Designer Intern ",
-      "company": "Gameloft Montreal",
-      "location": "Hanoi, vn",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000162478759",
-      "created": "2026-11-19T10:06:35.985Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
-      "id": "sr-744000162476551",
-      "title": "Sound Designer Intern ",
-      "company": "Gameloft Montreal",
-      "location": "Ho Chi Minh City, vn",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000162476551",
-      "created": "2026-11-19T10:03:30.728Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "sr-744000162432879",
       "title": "Animation Artist - Senior",
       "company": "Rodeo FX",
@@ -1067,19 +1015,6 @@
       "created": "2026-11-18T19:38:34.849000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
-    },
-    {
-      "id": "sr-744000162246709",
-      "title": "Sound Designer Intern",
-      "company": "Gameloft Montreal",
-      "location": "Yogyakarta, id",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000162246709",
-      "created": "2026-11-18T09:05:46.882Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "lv-1ee6dd1a-ce61-40ef-b755-6f7c299976af",
@@ -1472,19 +1407,6 @@
       "source": "Gameloft Montreal"
     },
     {
-      "id": "sr-744000158215559",
-      "title": "Game Designer (Middle/Senior)",
-      "company": "Gameloft Montreal",
-      "location": "Ho Chi Minh City, vn",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000158215559",
-      "created": "2026-10-28T07:01:24.064Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "sr-744000158130787",
       "title": "3D AI Generalist - 6 Months Contract",
       "company": "Rodeo FX",
@@ -1589,19 +1511,6 @@
       "source": "Sid Lee"
     },
     {
-      "id": "sr-744000157034009",
-      "title": "Graphic Designer (Middle/Senior)",
-      "company": "Gameloft Montreal",
-      "location": "Ho Chi Minh City, vn",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000157034009",
-      "created": "2026-10-22T04:12:14.664Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "sr-744000156806326",
       "title": "R&D Tax Incentives Manager (SR&ED)",
       "company": "Rodeo FX",
@@ -1691,19 +1600,6 @@
       "created": "2026-10-07T02:42:59.672Z",
       "category": "Gaming & Entertainment",
       "source": "Keywords Studios"
-    },
-    {
-      "id": "sr-744000153868129",
-      "title": "QA Lead",
-      "company": "Gameloft Montreal",
-      "location": "Brisbane, au",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000153868129",
-      "created": "2026-10-06T22:15:43.642Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "lv-062cb518-844a-45d3-9857-4f2effe218d8",
@@ -1990,19 +1886,6 @@
       "created": "2026-08-20T17:23:04.910Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000144514822",
-      "title": "Senior Graphic Designer",
-      "company": "Gameloft Montreal",
-      "location": "Brisbane, au",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000144514822",
-      "created": "2026-08-20T10:26:16.993Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "sr-744000143396449",
