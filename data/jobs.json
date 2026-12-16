@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-16T15:09:54.783473Z",
-  "count": 174,
+  "updated": "2026-12-16T22:56:47.433722Z",
+  "count": 171,
   "jobs": [
+    {
+      "id": "lv-62ddb3ad-1e32-4c58-8b6d-0d9cfba721bf",
+      "title": "Coordonnateur.trice, Opérations et projets – Produits et Technologies | Administrative Coordinator, Operations and Projects – Products and Technology",
+      "company": "Cirque du Soleil",
+      "location": "Montréal, QC",
+      "description": "Coordonnateur.trice, Opérations et projets \nProduits et Technologies \nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission \nDepuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féerique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/62ddb3ad-1e32-4c58-8b6d-0d9cfba721bf",
+      "created": "2026-12-15T22:09:23.239000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
     {
       "id": "sr-744000167086779",
       "title": "Account Manager - Japan ",
@@ -144,19 +157,6 @@
       "created": "2026-12-11T15:07:46.988Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000166548399",
-      "title": "Artiste de Capture - Capture Artist",
-      "company": "Gameloft Montreal",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000166548399",
-      "created": "2026-12-10T23:13:21.349Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "lv-b01990df-2600-455b-91e2-aebb820f7c93",
@@ -900,19 +900,6 @@
       "source": "Gameloft Montreal"
     },
     {
-      "id": "sr-744000163559639",
-      "title": "Programmeur Innovation GameTech - GameTech Innovation Developer",
-      "company": "Gameloft Montreal",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000163559639",
-      "created": "2026-11-24T23:21:33.459Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "sr-744000163286135",
       "title": "Compositing Lead",
       "company": "Rodeo FX",
@@ -1264,19 +1251,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "sr-744000160245731",
-      "title": "Avocat(e) - Lawyer",
-      "company": "Gameloft Montreal",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000160245731",
-      "created": "2026-11-06T15:56:16.121Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
-    },
-    {
       "id": "lv-d0941c18-4713-4b9b-a4f8-862c0afe4ee1",
       "title": "Director of Commercial Sponsorship - Americas",
       "company": "Cirque du Soleil",
@@ -1301,19 +1275,6 @@
       "created": "2026-11-05T14:18:41-05:00",
       "category": "Agence",
       "source": "Sid Lee"
-    },
-    {
-      "id": "sr-744000159725359",
-      "title": "[Disney Dreamlight Valley PC/Console] Analyste de données sénior - Senior Data Analyst ",
-      "company": "Gameloft Montreal",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/Gameloft/744000159725359",
-      "created": "2026-11-04T20:49:31.271Z",
-      "category": "Gaming & Entertainment",
-      "source": "Gameloft Montreal"
     },
     {
       "id": "lv-ae5d9c09-beba-450f-89d2-fece34d4225e",
