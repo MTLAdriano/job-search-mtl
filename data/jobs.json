@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-16T22:56:47.433722Z",
-  "count": 171,
+  "updated": "2026-12-17T05:07:18.141445Z",
+  "count": 172,
   "jobs": [
+    {
+      "id": "sr-744000167585442",
+      "title": "Art Director ",
+      "company": "Keywords Studios",
+      "location": "Box Hill, au",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/KeywordsStudios/744000167585442",
+      "created": "2026-12-17T03:02:26.498Z",
+      "category": "Gaming & Entertainment",
+      "source": "Keywords Studios"
+    },
     {
       "id": "lv-62ddb3ad-1e32-4c58-8b6d-0d9cfba721bf",
       "title": "Coordonnateur.trice, Opérations et projets – Produits et Technologies | Administrative Coordinator, Operations and Projects – Products and Technology",
