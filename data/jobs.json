@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-17T14:56:36.206737Z",
-  "count": 158,
+  "updated": "2026-12-17T20:23:18.943652Z",
+  "count": 160,
   "jobs": [
+    {
+      "id": "lv-d614e54d-fe03-4ab8-b88f-623842b296a4",
+      "title": "Special Effects Technician - KÀ",
+      "company": "Cirque du Soleil",
+      "location": "Las Vegas, NV",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n\n________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/d614e54d-fe03-4ab8-b88f-623842b296a4",
+      "created": "2026-12-17T18:35:07.228000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "gh-8499125",
+      "title": "Gestionnaire de l’Expérience Employé et des Opérations - Employee Experience & Operations Manager",
+      "company": "Sid Lee",
+      "location": "Montréal, Quebec, Canada",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://sidlee.com/en/careers/job-listing/jobdetails?gh_jid=8499125",
+      "created": "2026-12-17T14:40:33-05:00",
+      "category": "Agence",
+      "source": "Sid Lee"
+    },
     {
       "id": "sr-744000167585442",
       "title": "Art Director ",
