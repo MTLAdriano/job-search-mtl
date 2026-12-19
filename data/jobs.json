@@ -1,10 +1,49 @@
 {
-  "updated": "2026-12-18T20:23:27.216371Z",
-  "count": 157,
+  "updated": "2026-12-19T04:28:08.021348Z",
+  "count": 152,
   "jobs": [
     {
+      "id": "lv-182f7568-c020-4183-9f1f-205fbdadbe66",
+      "title": "Directeur·trice général·e | General Manager, Commercial – Resident & Touring Shows",
+      "company": "Cirque du Soleil",
+      "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n____________________________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/182f7568-c020-4183-9f1f-205fbdadbe66",
+      "created": "2026-12-18T22:36:02.745000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-091a73e3-7b04-41e8-9384-a92c4b9dfa9c",
+      "title": "Directeur général - Spectacles résidents et en tournée | General Manager, Commercial - Resident & Touring Shows",
+      "company": "Cirque du Soleil",
+      "location": "*En tournée | On tour",
+      "description": "Directeur général - Spectacles résidents et en tournée\nSoutien au opérations\n \n \n \n \nCe poste de directeur général ou de directrice générale s'applique autant à nos spectacles résidents qu'à nos productions en tournée. Selon le poste spécifique à combler, le rôle peut être établi de façon permanente dans un marché donné ou impliquer une relocalisation et des déplacements dans le cadre d'une production en tournée. Les détails précis sur le lieu et la formule du poste seront communiqués au cours d",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/091a73e3-7b04-41e8-9384-a92c4b9dfa9c",
+      "created": "2026-12-18T22:32:20.122000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-8f141c47-886e-447c-922e-049326b0196e",
+      "title": "Coordonnateur.trice – Opérations Talent (Temporaire 12 mois) | Coordinator – Talent Operations (Temporary 12 months)",
+      "company": "Cirque du Soleil",
+      "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
+      "description": "Coordonnateur.trice – Opérations Talent (Temporaire 12 mois)\nTalent \nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission\nDepuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féerique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/8f141c47-886e-447c-922e-049326b0196e",
+      "created": "2026-12-18T20:56:59.992000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
       "id": "lv-8f8be1ba-1464-4a5f-8980-0a9382543e53",
-      "title": "Coordonnateur.trice – Opérations Talent | Coordinator -Talent Operations",
+      "title": "Coordonnateur.trice – Opérations Talent | Coordinator – Talent Operations",
       "company": "Cirque du Soleil",
       "location": "Montréal, Québec, Canada | Montreal, Quebec",
       "description": "Coordonnateur.trice – Opérations Talent\nTalent \nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission\nDepuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féerique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos productions à veni",
@@ -134,7 +173,7 @@
     },
     {
       "id": "lv-e38e64cb-7cee-4927-b1e7-6d520a0f0d64",
-      "title": "On-Call Wardrobe Technician – Michael Jackson ONE",
+      "title": "Technicien·ne aux costumes sur appel | On-Call Wardrobe Technician – Michael Jackson ONE",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n_____________________________________________\n",
@@ -147,7 +186,7 @@
     },
     {
       "id": "lv-903656a5-14f2-4620-8513-130bdb9f69e4",
-      "title": "On-Call Props Technician – Michael Jackson ONE",
+      "title": "Technicien·ne aux accessoires de scène sur appel | On-Call Props Technician – Michael Jackson ONE",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n\n____________________________________________________________\n",
@@ -160,7 +199,7 @@
     },
     {
       "id": "lv-6c4a5957-0eaf-4a53-98ac-164b4ad3dd2c",
-      "title": "On-Call Aquatics Technician - \"O\"",
+      "title": "Technicien·ne aquatique sur appel | On-Call Aquatics Technician - \"O\"",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "",
@@ -173,7 +212,7 @@
     },
     {
       "id": "lv-0ae6cd5a-92a8-4948-a0b3-ef16cab6d42b",
-      "title": "​​Head Electrician (Touring)​ – Paw Patrol Live! A Mighty Adventure",
+      "title": "Chef·fe électricien·ne | ​​Head Electrician – Paw Patrol Live! A Mighty Adventure",
       "company": "Cirque du Soleil",
       "location": "En tournée, États-Unis | On Tour",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n___________________________________________________________________________\n",
@@ -181,19 +220,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/0ae6cd5a-92a8-4948-a0b3-ef16cab6d42b",
       "created": "2026-12-12T00:23:40.382000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-e2f8b871-c08d-4193-92a3-ee155947b572",
-      "title": "​​Head Audio (Touring)​ – Paw Patrol Live! A Mighty Adventure",
-      "company": "Cirque du Soleil",
-      "location": "En tournée, États-Unis | On Tour",
-      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n________________________________________________________\n",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/e2f8b871-c08d-4193-92a3-ee155947b572",
-      "created": "2026-12-12T00:16:03.280000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
@@ -264,7 +290,7 @@
     },
     {
       "id": "lv-b01990df-2600-455b-91e2-aebb820f7c93",
-      "title": "Marketing Manager – Las Vegas Resident Shows",
+      "title": "Gestionnaire Marketing | Marketing Manager – Las Vegas Resident Shows",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n____________________________________________________________________\n",
@@ -277,7 +303,7 @@
     },
     {
       "id": "lv-790e1457-070e-429f-9b58-7b89746cf6c5",
-      "title": "Digital Marketing Manager – Resident Shows",
+      "title": "Gerstionnaire Marketing Digital | Digital Marketing Manager – Resident Shows",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n_______________________________________________\n",
@@ -290,7 +316,7 @@
     },
     {
       "id": "lv-fa412c00-05f7-45f1-a845-0277d9d16e91",
-      "title": "Lighting Technician - Drawn to Life",
+      "title": "Technicien·ne en éclairage | Lighting Technician - Drawn to Life",
       "company": "Cirque du Soleil",
       "location": "Orlando, Floride, États-Unis | Orlando, Florida",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n\n________________________________________\n",
@@ -355,7 +381,7 @@
     },
     {
       "id": "lv-7d84cb9c-2e7b-4e38-9c13-ffdbd6d24f3a",
-      "title": "Director, Marketing and Sales",
+      "title": "Directrice.eur Marketing & Ventes | Director, Marketing and Sales",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "",
@@ -381,7 +407,7 @@
     },
     {
       "id": "lv-0ff4b01a-1617-4b02-b468-465abb71e0a2",
-      "title": "Senior Digital Marketing Manager – Americas Resident Shows",
+      "title": "Gestionnaire principal.e Marketing | Senior Digital Marketing Manager – Americas Resident Shows",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n \n__________________________________________________\n",
@@ -472,7 +498,7 @@
     },
     {
       "id": "lv-536b84e7-1968-478d-a67b-a72c7f428e05",
-      "title": "Technical Director - 'Auana",
+      "title": "Directeur·trice technique – ‘Auana | Technical Director – ‘Auana",
       "company": "Cirque du Soleil",
       "location": "Honolulu, Hawaï, États-Unis | Honolulu, HI",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n______________________________________\n",
@@ -511,7 +537,7 @@
     },
     {
       "id": "lv-30d5c022-1056-4571-ac8a-8e4b5ddc95de",
-      "title": "Sales Manager – 'Auana",
+      "title": "Gestionnaire des ventes – 'Auana | Sales Manager – 'Auana",
       "company": "Cirque du Soleil",
       "location": "Honolulu, Hawaï, États-Unis | Honolulu, HI",
       "description": "",
@@ -524,7 +550,7 @@
     },
     {
       "id": "lv-ce4cec31-5fdf-4ca1-a25c-3c5cd85205e1",
-      "title": "Therapist - ALIZÉ",
+      "title": "Therapist – ALIZÉ",
       "company": "Cirque du Soleil",
       "location": "Berlin, Allemagne | Berlin, Germany",
       "description": "Therapist – Alizé, Theater Am Potsdamer Platz, Berlin \nPerformance Medicine\n \n \nThe Therapist will learn, demonstrate and deliver Performance Medicine department services while reporting operationally to the Head Therapist of Performance Medicine and the Artistic Director, as well as functionally to the Manager of Performance Medicine.\n \n \nThe Therapist will: \nRespect all arrangements and agreements made between Cirque du Soleil and other medical authorities and institutions in an ethical and pr",
@@ -810,7 +836,7 @@
     },
     {
       "id": "lv-e93d5f9c-843d-4e29-a3c1-67c253c51eec",
-      "title": "HR Manager - EMEA",
+      "title": "Gestionnaire Ressources Humaines – EMEA | HR Manager – EMEA",
       "company": "Cirque du Soleil",
       "location": "Londres, Royaume-Uni | London, UK",
       "description": "",
@@ -979,7 +1005,7 @@
     },
     {
       "id": "lv-1ee6dd1a-ce61-40ef-b755-6f7c299976af",
-      "title": "Production Manager - PAW Patrol Live! A Mighty Adventure",
+      "title": "Gestionnaire de production | Production Manager - PAW Patrol Live! A Mighty Adventure",
       "company": "Cirque du Soleil",
       "location": "En tournée, États-Unis | On Tour",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n______________________________\n",
@@ -992,7 +1018,7 @@
     },
     {
       "id": "lv-6be627ce-0ba3-48ce-82a4-33fc783e117d",
-      "title": "Audio Technician - KÀ",
+      "title": "Technicien·ne en sonorisation | Audio Technician – KÀ",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n_________________________________________\n",
@@ -1005,7 +1031,7 @@
     },
     {
       "id": "lv-5ecaec0b-a6a7-48f7-9534-00ff08401db4",
-      "title": "Brand Identity Advisor",
+      "title": "Conseiller.ère en identité de marque | Brand Identity Advisor",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n__________________________________________________\n",
@@ -1096,7 +1122,7 @@
     },
     {
       "id": "lv-639cf74b-6b61-4bc8-a314-445bf179ccbc",
-      "title": "General Stage Manager - LUDO",
+      "title": "Gestionnaire de scène | General Stage Manager - LUDO",
       "company": "Cirque du Soleil",
       "location": "Nuevo Nayarit",
       "description": "",
@@ -1161,7 +1187,7 @@
     },
     {
       "id": "lv-d0941c18-4713-4b9b-a4f8-862c0afe4ee1",
-      "title": "Director of Commercial Sponsorship - Americas",
+      "title": "Directeur·trice des commandites et partenariats commerciaux | Director of Commercial Sponsorship – Americas",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "",
@@ -1187,7 +1213,7 @@
     },
     {
       "id": "lv-ae5d9c09-beba-450f-89d2-fece34d4225e",
-      "title": "Musical Instrument Technician (MIT) - Blue Man Group",
+      "title": "Technicien.ne Instruments de Musique | Musical Instrument Technician - Blue Man Group",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n________________________________________\n",
@@ -1226,7 +1252,7 @@
     },
     {
       "id": "lv-2590f4c7-4515-4a9a-aa7d-75f10e537bbf",
-      "title": "Wardrobe Technician - ALIZÉ",
+      "title": "Technicien.ne Garde-Robe | Wardrobe Technician - ALIZÉ",
       "company": "Cirque du Soleil",
       "location": "Berlin, Allemagne | Berlin, Germany",
       "description": "Wardrobe Technician – ALIZÉ\nCostumes and Props\n \n \nWe are looking for a Wardrobe Technician whose role, as a part of the Wardrobe team, will be to ensure costume elements are well maintained and the smooth running of shows.  Under the leadership of the HOD of Wardrobe, all team members are expected to support the show and their co-workers in a positive and professional manner. All duties are to be performed in accordance with department and property policies, practices, and procedures. The ideal",
@@ -1239,7 +1265,7 @@
     },
     {
       "id": "lv-3ccbf2e9-6a72-47a6-b7d5-dbdcaf7476cb",
-      "title": "Senior Marketing Manager - 'Auana",
+      "title": "Gestionnaire principal·e, marketing – 'Auana | Senior Marketing Manager – 'Auana",
       "company": "Cirque du Soleil",
       "location": "Honolulu, Hawaï, États-Unis | Honolulu, HI",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n___________________________\n",
@@ -1278,7 +1304,7 @@
     },
     {
       "id": "lv-4ff93ea9-d4e4-4b2f-bd2d-66663f120fd8",
-      "title": "HR Manager - Americas",
+      "title": "Gestionnaire Ressources Humaines | HR Manager – Americas",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "",
@@ -1304,7 +1330,7 @@
     },
     {
       "id": "lv-f13da8df-7976-4b45-9abf-b8cd6c56b0d7",
-      "title": "Head Carpenter - PAW Patrol Live! A Mighty Adventure",
+      "title": "Chef·fe machiniste de scène | Head Carpenter - PAW Patrol Live! A Mighty Adventure",
       "company": "Cirque du Soleil",
       "location": "En tournée, États-Unis | On Tour",
       "description": "",
@@ -1317,7 +1343,7 @@
     },
     {
       "id": "lv-4c7bad5f-9ea1-40ff-a6c9-19339074af93",
-      "title": "Assistant Carpenter - PAW Patrol Live! A Mighty Adventure",
+      "title": "Assistant·e machiniste de scène | Assistant Carpenter - PAW Patrol Live! A Mighty Adventure",
       "company": "Cirque du Soleil",
       "location": "En tournée, États-Unis | On Tour",
       "description": "",
@@ -1325,19 +1351,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/4c7bad5f-9ea1-40ff-a6c9-19339074af93",
       "created": "2026-10-26T22:14:25.573000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-95f3894a-b33a-4193-92ce-84b65ca9a92f",
-      "title": "Assistant Audio Video - Paw Patrol Live! A Mighty Adventure",
-      "company": "Cirque du Soleil",
-      "location": "En tournée, États-Unis | On Tour",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/95f3894a-b33a-4193-92ce-84b65ca9a92f",
-      "created": "2026-10-26T22:01:33.743000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
@@ -1394,19 +1407,6 @@
       "source": "Cirque du Soleil"
     },
     {
-      "id": "lv-e2bf9371-7de8-4f8b-b821-aea7c5090f23",
-      "title": "Director of Commercial Finance - Americas",
-      "company": "Cirque du Soleil",
-      "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/e2bf9371-7de8-4f8b-b821-aea7c5090f23",
-      "created": "2026-10-19T20:29:53.400000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
       "id": "sr-744000155761320",
       "title": "Creature Effects Artist - Senior",
       "company": "Rodeo FX",
@@ -1447,7 +1447,7 @@
     },
     {
       "id": "lv-c869950a-9302-4b06-8481-b3b590d89fe6",
-      "title": "Senior Sales Manager – Americas Resident Shows",
+      "title": "Gestionnaire principal.e des ventes | Senior Sales Manager – Americas Resident Shows",
       "company": "Cirque du Soleil",
       "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
       "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***  \n \n__________________________________________________________\n",
@@ -1470,19 +1470,6 @@
       "created": "2026-09-18T18:11:46.771Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
-    },
-    {
-      "id": "lv-9174062a-5e1c-4527-bf0d-e67ed84a0654",
-      "title": "Director of Communications - Americas (Touring & Resident)",
-      "company": "Cirque du Soleil",
-      "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
-      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n____________________________________________________\n",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/9174062a-5e1c-4527-bf0d-e67ed84a0654",
-      "created": "2026-09-17T21:13:28.408000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
     },
     {
       "id": "sr-744000149246099",
@@ -1509,58 +1496,6 @@
       "created": "2026-09-09T04:33:07.144Z",
       "category": "Gaming & Entertainment",
       "source": "Keywords Studios"
-    },
-    {
-      "id": "lv-15f1a04f-717d-46e1-8ed8-be5a9c8f8529",
-      "title": "Banque de candidatures : Costumier | General Pipeline: Costumer",
-      "company": "Cirque du Soleil",
-      "location": "Montréal, Québec, Canada | Montreal, Quebec",
-      "description": "Banque de candidatures : Costumier\nCostumes et accessoires\nOccasionnel/Sur appel\n \nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.  \n \n \nNOTRE MISSION\n \nDepuis 1984, Le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l’imaginaire et surprendre les spectateurs! L’innovation et la créativité sont au cœur de nos spectacles et continueront de transcend",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/15f1a04f-717d-46e1-8ed8-be5a9c8f8529",
-      "created": "2026-09-03T14:51:35.342000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-fa841bd2-6efd-415a-9e9c-a11a25d2166e",
-      "title": "Banque de candidatures : Chapelier.ère | General Pipeline: Hat Maker",
-      "company": "Cirque du Soleil",
-      "location": "Montréal, Québec, Canada | Montreal, Quebec",
-      "description": "Banque de candidatures : Chapelier.ère\nCostumes et accessoires\nOccasionnel/Sur appel\n \n \nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.  \n \n \nNOTRE MISSION\n \nDepuis 1984, Le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l’imaginaire et surprendre les spectateurs! L’innovation et la créativité sont au cœur de nos spectacles et continueront de tra",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/fa841bd2-6efd-415a-9e9c-a11a25d2166e",
-      "created": "2026-09-03T14:37:01.268000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-90d9962e-bbfa-4f77-8c42-9747eb3b46bf",
-      "title": "Banque de candidatures : Découpeur | General Pipeline: Cutter",
-      "company": "Cirque du Soleil",
-      "location": "Montréal, Québec, Canada | Montreal, Quebec",
-      "description": "Banque de candidatures : Découpeur\nCostumes et accessoires\nOccasionnel/Sur appel\n \n \nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.  \n \n \nNOTRE MISSION\n \nDepuis 1984, Le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féérique afin de repousser sans cesse les limites de l’imaginaire et surprendre les spectateurs! L’innovation et la créativité sont au cœur de nos spectacles et continueront de transce",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/90d9962e-bbfa-4f77-8c42-9747eb3b46bf",
-      "created": "2026-09-03T13:38:07.201000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-4d992664-c803-47cb-a6ec-9ae28fdeff27",
-      "title": "Banque de candidatures : Accessoiriste costumes | General Pipeline : Costume Props Specialist",
-      "company": "Cirque du Soleil",
-      "location": "Montréal, Québec, Canada | Montreal, Quebec",
-      "description": "Banque de candidatures : Accessoiriste costumesCostumes et accessoires\nOccasionnel/Sur appel\n \nEs-tu prêt à faire le grand saut?\nLe Groupe Cirque du Soleil a vécu toute une série d’acrobaties et de contorsions au cours des derniers mois. Mais nous sommes des ambitieux et des passionnés de notre travail, et nous savons toujours retomber sur nos pieds, même après des culbutes périlleuses.\nNotre cœur bat donc très fort à l’idée de rebâtir notre entreprise et de rêver à son futur grandiose. As-tu l’",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/4d992664-c803-47cb-a6ec-9ae28fdeff27",
-      "created": "2026-09-02T19:51:52.232000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
     },
     {
       "id": "sr-744000146665815",
