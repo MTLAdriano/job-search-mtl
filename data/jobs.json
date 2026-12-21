@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-21T04:42:05.119057Z",
+  "updated": "2026-12-21T17:41:26.451924Z",
   "count": 152,
   "jobs": [
+    {
+      "id": "sr-744000168256039",
+      "title": "Prep Artist (Paint / Roto)",
+      "company": "Rodeo FX",
+      "location": "Bengaluru, in",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000168256039",
+      "created": "2026-12-21T15:12:05.687Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
+    {
+      "id": "sr-744000168213325",
+      "title": "TECHNICIEN SUPPORT INFORMATIQUE - SERVICE DESK",
+      "company": "Rodeo FX",
+      "location": "Paris, fr",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000168213325",
+      "created": "2026-12-21T11:46:02.084Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
     {
       "id": "lv-182f7568-c020-4183-9f1f-205fbdadbe66",
       "title": "Directeur·trice général·e | General Manager, Commercial – Resident & Touring Shows",
@@ -623,32 +649,6 @@
       "salary_max": null,
       "url": "https://careers.smartrecruiters.com/RodeoFX/744000165088929",
       "created": "2026-12-03T16:40:42.083Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000165078909",
-      "title": "Motion Graphics Artist",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165078909",
-      "created": "2026-12-03T15:53:17.200Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000165073722",
-      "title": "Artiste Motion Graphics",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000165073722",
-      "created": "2026-12-03T15:40:04.017Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
     },
