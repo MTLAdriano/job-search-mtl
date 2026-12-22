@@ -1,30 +1,17 @@
 {
-  "updated": "2026-12-22T11:08:28.777966Z",
-  "count": 147,
+  "updated": "2026-12-22T18:55:50.553221Z",
+  "count": 146,
   "jobs": [
     {
-      "id": "sr-744000168256039",
-      "title": "Prep Artist (Paint / Roto)",
-      "company": "Rodeo FX",
-      "location": "Bengaluru, in",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000168256039",
-      "created": "2026-12-21T15:12:05.687Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000168213325",
+      "id": "sr-744000168591280",
       "title": "TECHNICIEN SUPPORT INFORMATIQUE - SERVICE DESK",
       "company": "Rodeo FX",
       "location": "Paris, fr",
       "description": "",
       "salary_min": null,
       "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000168213325",
-      "created": "2026-12-21T11:46:02.084Z",
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000168591280",
+      "created": "2026-12-22T18:05:30.315Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
     },
@@ -311,6 +298,19 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/790e1457-070e-429f-9b58-7b89746cf6c5",
       "created": "2026-12-10T22:42:58.539000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-8c301ccb-3ee7-4f2e-8c28-da2e8a30243c",
+      "title": "Chef d’équipe, entretien des immeubles | Team Lead, Building Maintenance",
+      "company": "Cirque du Soleil",
+      "location": "Montréal, Québec, Canada | Montreal, Quebec",
+      "description": "Chef d’équipe, entretien des immeubles\nServices immobiliers \nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission Depuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féerique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos produ",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/8c301ccb-3ee7-4f2e-8c28-da2e8a30243c",
+      "created": "2026-12-10T19:46:47.220000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
@@ -1143,19 +1143,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/dae601d6-804a-45e3-8ce8-1f09c7a1375f",
       "created": "2026-11-06T16:37:21.171000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-d0941c18-4713-4b9b-a4f8-862c0afe4ee1",
-      "title": "Directeur·trice des commandites et partenariats commerciaux | Director of Commercial Sponsorship – Americas",
-      "company": "Cirque du Soleil",
-      "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
-      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n_______________________________________________\n",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/d0941c18-4713-4b9b-a4f8-862c0afe4ee1",
-      "created": "2026-11-05T18:55:35.812000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
