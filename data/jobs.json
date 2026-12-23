@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-23T00:13:23.362693Z",
+  "updated": "2026-12-23T11:15:22.312329Z",
   "count": 147,
   "jobs": [
+    {
+      "id": "sr-744000168676109",
+      "title": "Unreal Engine デベロッパー",
+      "company": "Keywords Studios",
+      "location": "Tokyo, jp",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/KeywordsStudios/744000168676109",
+      "created": "2026-12-23T03:27:13.216Z",
+      "category": "Gaming & Entertainment",
+      "source": "Keywords Studios"
+    },
+    {
+      "id": "sr-744000168676069",
+      "title": "Unreal Engine Developer ",
+      "company": "Keywords Studios",
+      "location": "Tokyo, jp",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/KeywordsStudios/744000168676069",
+      "created": "2026-12-23T03:26:36.517Z",
+      "category": "Gaming & Entertainment",
+      "source": "Keywords Studios"
+    },
     {
       "id": "sr-744000168591280",
       "title": "TECHNICIEN SUPPORT INFORMATIQUE - SERVICE DESK",
@@ -1455,32 +1481,6 @@
       "salary_max": null,
       "url": "https://careers.smartrecruiters.com/KeywordsStudios/744000146666791",
       "created": "2026-09-01T09:36:32.161Z",
-      "category": "Gaming & Entertainment",
-      "source": "Keywords Studios"
-    },
-    {
-      "id": "sr-744000146667289",
-      "title": "Unreal Engineプログラマー",
-      "company": "Keywords Studios",
-      "location": "Tokyo, jp",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/KeywordsStudios/744000146667289",
-      "created": "2026-09-01T09:35:13.177Z",
-      "category": "Gaming & Entertainment",
-      "source": "Keywords Studios"
-    },
-    {
-      "id": "sr-744000146664081",
-      "title": "Unreal Engine Programmer",
-      "company": "Keywords Studios",
-      "location": "Tokyo, jp",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/KeywordsStudios/744000146664081",
-      "created": "2026-09-01T09:32:50.242Z",
       "category": "Gaming & Entertainment",
       "source": "Keywords Studios"
     },
