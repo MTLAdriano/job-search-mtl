@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T18:55:50.553221Z",
-  "count": 146,
+  "updated": "2026-12-23T00:13:23.362693Z",
+  "count": 147,
   "jobs": [
     {
       "id": "sr-744000168591280",
@@ -51,6 +51,19 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/8f141c47-886e-447c-922e-049326b0196e",
       "created": "2026-12-18T20:56:59.992000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-397f3fbb-0e64-4bab-a662-b94a3c19cf63",
+      "title": "Analyste financier.ère – FP&A | Financial Analyst - FP&A",
+      "company": "Cirque du Soleil",
+      "location": "Montréal, Québec, Canada | Montreal, Quebec",
+      "description": " Analyste financier.ère – FP&A\nFinance et comptabilité \nÀ propos de nous\nNous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.\nNotre mission \nDepuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féerique afin de repousser sans cesse les limites de l'imaginaire et surprendre les spectateurs ! L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos productio",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/397f3fbb-0e64-4bab-a662-b94a3c19cf63",
+      "created": "2026-12-18T19:28:46.979000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
@@ -118,6 +131,19 @@
       "created": "2026-12-18T14:41:45.113Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
+    },
+    {
+      "id": "lv-d614e54d-fe03-4ab8-b88f-623842b296a4",
+      "title": "Technicien·ne en effets spéciaux – KÀ | Special Effects Technician – KÀ",
+      "company": "Cirque du Soleil",
+      "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n_______________________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/d614e54d-fe03-4ab8-b88f-623842b296a4",
+      "created": "2026-12-17T18:35:07.228000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
     },
     {
       "id": "gh-8499125",
@@ -1364,19 +1390,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/062cb518-844a-45d3-9857-4f2effe218d8",
       "created": "2026-10-06T16:08:11.584000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-c869950a-9302-4b06-8481-b3b590d89fe6",
-      "title": "Gestionnaire principal.e des ventes | Senior Sales Manager – Americas Resident Shows",
-      "company": "Cirque du Soleil",
-      "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
-      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***  \n \n__________________________________________________________\n",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/c869950a-9302-4b06-8481-b3b590d89fe6",
-      "created": "2026-10-06T00:03:27.649000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
