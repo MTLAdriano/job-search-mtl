@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-23T18:48:51.770920Z",
-  "count": 147,
+  "updated": "2026-12-24T00:00:44.942154Z",
+  "count": 146,
   "jobs": [
+    {
+      "id": "sr-744000168810039",
+      "title": "Rigging Artist - Senior ",
+      "company": "Rodeo FX",
+      "location": "Bengaluru, in",
+      "description": "",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://careers.smartrecruiters.com/RodeoFX/744000168810039",
+      "created": "2026-12-23T20:38:50.974Z",
+      "category": "Gaming & Entertainment",
+      "source": "Rodeo FX"
+    },
     {
       "id": "sr-744000168676109",
       "title": "Unreal Engine デベロッパー",
@@ -1091,32 +1104,6 @@
       "salary_max": null,
       "url": "https://careers.smartrecruiters.com/RodeoFX/744000161826969",
       "created": "2026-11-16T14:37:55.924Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000161564940",
-      "title": "Senior Maya Technical Director (TD) - 6 Month Contract",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000161564940",
-      "created": "2026-11-13T19:39:43.471Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000161564259",
-      "title": "Directeur Technique Maya Senior - Contrat de 6 mois",
-      "company": "Rodeo FX",
-      "location": "Montreal, ca",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000161564259",
-      "created": "2026-11-13T19:31:03.672Z",
       "category": "Gaming & Entertainment",
       "source": "Rodeo FX"
     },
