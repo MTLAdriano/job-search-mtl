@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T18:44:36.419574Z",
-  "count": 135,
+  "updated": "2026-12-29T02:51:07.644103Z",
+  "count": 134,
   "jobs": [
     {
       "id": "sr-744000169070849",
@@ -1117,19 +1117,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/1ee6dd1a-ce61-40ef-b755-6f7c299976af",
       "created": "2026-11-17T16:40:36.548000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-6be627ce-0ba3-48ce-82a4-33fc783e117d",
-      "title": "Technicien·ne en sonorisation | Audio Technician – KÀ",
-      "company": "Cirque du Soleil",
-      "location": "Las Vegas, Nevada, États-Unis | Las Vegas, Nevada",
-      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n_________________________________________\n",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/6be627ce-0ba3-48ce-82a4-33fc783e117d",
-      "created": "2026-11-17T15:09:22.195000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
