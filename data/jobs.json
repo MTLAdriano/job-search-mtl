@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-29T12:06:20.335144Z",
-  "count": 134,
+  "updated": "2026-12-29T22:03:01.102340Z",
+  "count": 132,
   "jobs": [
+    {
+      "id": "lv-813686ec-829d-4f02-9943-b02079825ba2",
+      "title": "Assistant.e chef.fe machiniste – ALEGRIA | Assistant Head of Carpentry – ALEGRIA",
+      "company": "Cirque du Soleil",
+      "location": "*En tournée | On tour",
+      "description": "Adjoint au chef de département, machiniste – Spectacle en tournée\nMenuiserie de scène et accessoires\n \n \n* Veuillez noter que ce poste implique de participer à des tournées internationales à temps plein et de travailler à l’étranger. *\n \nNous recherchons un adjoint au chef de département (« AHOD ») en machiniste pour soutenir les opérations liées à la scène, aux décors et aux accessoires de l’un des spectacles en tournée du Cirque du Soleil. Relevant du directeur technique et travaillant sous la",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/813686ec-829d-4f02-9943-b02079825ba2",
+      "created": "2026-12-29T20:12:31.852000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
+    {
+      "id": "lv-712ed221-17ec-412d-9e51-288f1a722089",
+      "title": "Ambassadeur.drice | Brand Ambassador & Ticket Sales Representative – 'Auana",
+      "company": "Cirque du Soleil",
+      "location": "Honolulu, Hawaï, États-Unis | Honolulu, HI",
+      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n_______________________________________________\n",
+      "salary_min": null,
+      "salary_max": null,
+      "url": "https://jobs.lever.co/cirquedusoleil/712ed221-17ec-412d-9e51-288f1a722089",
+      "created": "2026-12-29T18:47:50.320000Z",
+      "category": "Gaming & Entertainment",
+      "source": "Cirque du Soleil"
+    },
     {
       "id": "sr-744000169070849",
       "title": "Technical Artist",
@@ -363,19 +389,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/6c4a5957-0eaf-4a53-98ac-164b4ad3dd2c",
       "created": "2026-12-15T00:42:18.335000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-0ae6cd5a-92a8-4948-a0b3-ef16cab6d42b",
-      "title": "Chef·fe électricien·ne | ​​Head Electrician – Paw Patrol Live! A Mighty Adventure",
-      "company": "Cirque du Soleil",
-      "location": "En tournée, États-Unis | On Tour",
-      "description": "***Le poste étant situé aux États-Unis, la description de poste est disponible uniquement en anglais.***\n***As this position in based in the United States, the job description is available in English only.***\n \n___________________________________________________________________________\n",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/0ae6cd5a-92a8-4948-a0b3-ef16cab6d42b",
-      "created": "2026-12-12T00:23:40.382000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
@@ -887,32 +900,6 @@
       "source": "Rodeo FX"
     },
     {
-      "id": "sr-744000164601223",
-      "title": "Artiste de maquettes - Senior - Contrat temporaire",
-      "company": "Rodeo FX",
-      "location": "Paris, fr",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000164601223",
-      "created": "2026-12-01T16:22:48.293Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
-      "id": "sr-744000164594565",
-      "title": "Layout Artist - Senior - Temporary contract",
-      "company": "Rodeo FX",
-      "location": "Paris, fr",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://careers.smartrecruiters.com/RodeoFX/744000164594565",
-      "created": "2026-12-01T16:22:27.147Z",
-      "category": "Gaming & Entertainment",
-      "source": "Rodeo FX"
-    },
-    {
       "id": "sr-744000164384209",
       "title": "Technicien.ne Comptable - Mikros Animation",
       "company": "Rodeo FX",
@@ -1377,19 +1364,6 @@
       "salary_max": null,
       "url": "https://jobs.lever.co/cirquedusoleil/f13da8df-7976-4b45-9abf-b8cd6c56b0d7",
       "created": "2026-10-26T22:19:31.804000Z",
-      "category": "Gaming & Entertainment",
-      "source": "Cirque du Soleil"
-    },
-    {
-      "id": "lv-4c7bad5f-9ea1-40ff-a6c9-19339074af93",
-      "title": "Assistant·e machiniste de scène | Assistant Carpenter - PAW Patrol Live! A Mighty Adventure",
-      "company": "Cirque du Soleil",
-      "location": "En tournée, États-Unis | On Tour",
-      "description": "",
-      "salary_min": null,
-      "salary_max": null,
-      "url": "https://jobs.lever.co/cirquedusoleil/4c7bad5f-9ea1-40ff-a6c9-19339074af93",
-      "created": "2026-10-26T22:14:25.573000Z",
       "category": "Gaming & Entertainment",
       "source": "Cirque du Soleil"
     },
